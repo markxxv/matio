@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Drama Series for Licensing | Matio Studios</title>
 <meta name="description" content="Ready-to-license horizontal drama series for FAST, AVOD and SVOD. 2.87M YouTube views in 5 months. Rights, delivery specs and screeners on request.">
-<!-- WIREFRAME ONLY: remove the robots tag below at launch -->
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://[studio-domain]/licensing">
 <meta property="og:type" content="website">
@@ -233,7 +232,7 @@
   :root { --ink:#171717; }
   body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--ink); }
   details > summary::-webkit-details-marker { display:none; }
-  /* wireframe image frame: crossed box */
+  /* image placeholder frame: crossed box */
   .frame { position:relative; display:flex; align-items:center; justify-content:center; background:
       linear-gradient(to top right, transparent calc(50% - 1px), #a3a3a3 calc(50% - 1px), #a3a3a3 calc(50% + 1px), transparent calc(50% + 1px)),
       linear-gradient(to bottom right, transparent calc(50% - 1px), #a3a3a3 calc(50% - 1px), #a3a3a3 calc(50% + 1px), transparent calc(50% + 1px)),
@@ -245,14 +244,6 @@
   .btn-secondary { background:#fff; color:#171717; }
   .btn-secondary:hover { background:#171717; color:#fff; }
   .btn-primary:focus-visible, .btn-secondary:focus-visible, a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible { outline:2px solid #171717; outline-offset:2px; }
-  /* placeholders */
-  .ph { font-family: ui-monospace, Menlo, Consolas, monospace; font-size:.92em; padding:0 .25em; background:#fef3c7; outline:1px dashed #b45309; outline-offset:-1px; white-space:normal; }
-  body.no-ph .ph { background:transparent; outline:none; font-family:inherit; font-size:inherit; padding:0; }
-  /* annotations */
-  .wf-tag { display:inline-block; background:#171717; color:#fff; font: 11px/1 ui-monospace, Menlo, Consolas, monospace; padding:.35rem .5rem; letter-spacing:.02em; }
-  .wf-note { border:1px dashed #737373; background:#fafafa; padding:.75rem .9rem; font: 12px/1.5 ui-monospace, Menlo, Consolas, monospace; color:#404040; }
-  .wf-note > b { display:inline-block; background:#e5e5e5; color:#171717; padding:0 .35rem; margin-right:.4rem; }
-  body.no-notes .wf-tag, body.no-notes .wf-note { display:none; }
   .nav-link[aria-current="true"] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
   [role="tab"][aria-selected="true"] { background:#171717; color:#fff; }
   .slider { scrollbar-width: thin; scrollbar-color:#171717 #e5e5e5; }
@@ -261,6 +252,8 @@
   .slide[aria-pressed="true"] .frame { outline:3px solid #171717; outline-offset:2px; }
   .sk-bar { background: repeating-linear-gradient(135deg,#e5e5e5 0 6px,#f5f5f5 6px 12px); }
   .nav-link[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+  /* business placeholders, shown as plain text */
+  .ph { white-space: normal; }
 </style>
 </head>
 
@@ -298,8 +291,7 @@
 <!-- HERO -->
 <section id="hero" class="border-b-2 border-neutral-900 bg-neutral-50" aria-labelledby="h1">
   <div class="mx-auto max-w-6xl px-4 py-14 md:py-20">
-    <span class="wf-tag">[SECTION 01 · HERO]</span>
-    <div class="mt-8 max-w-3xl">
+    <div class="max-w-3xl">
       <p class="font-mono text-xs uppercase tracking-wider text-neutral-600">Licensing · Ready-to-license catalog</p>
       <h1 id="h1" class="mt-4 text-4xl font-black leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">Finished drama series, ready for your schedule</h1>
       <p class="mt-6 text-lg leading-relaxed text-neutral-800 md:text-xl">Horizontal, English-language drama series for FAST, AVOD and SVOD. Each title comes with 16:9 masters, English captions, artwork, metadata and chain-of-title documents. Licenses are non-exclusive or exclusive, by territory and window.</p>
@@ -316,14 +308,12 @@
     </dl>
     </div>
     <p class="mt-4 font-mono text-[11px] text-neutral-500">YouTube Studio, Jul 7 to Dec 10, 2026, all formats. <a class="underline" href="audience.html">Methodology and full breakdown</a>.</p>
-    <div class="wf-note mt-8 max-w-3xl"><b>WIREFRAME NOTE</b>One column, no price, two actions. The three numbers are the calmest proof: reach, hours watched and how long people stay on a full-length cut. Everything else about the data lives on audience.html, and production lives on production.html.</div>
   </div>
 </section>
 
 <!-- TITLE SLIDER -->
 <section id="titles" class="border-b-2 border-neutral-900 bg-white" aria-labelledby="h-titles">
   <div class="mx-auto max-w-6xl px-4 py-10 md:py-12">
-    <span class="wf-tag">[SECTION 02 · TITLE SLIDER]</span>
     <div class="mt-5 flex items-end justify-between gap-4">
       <div>
         <h2 id="h-titles" class="font-mono text-xs font-bold uppercase tracking-[0.2em] text-neutral-900">Catalog preview · selected titles from matio.tv</h2>
@@ -413,14 +403,13 @@
       <p class="font-mono text-xs text-neutral-700" id="sliderSel" aria-live="polite">Selected for screener: none</p>
       <a href="#inquiry" class="underline underline-offset-4">Go to request form</a>
     </div>
-    <div class="wf-note mt-6"><b>WIREFRAME NOTE</b>Same order as matio.tv on Dec 11, 2026. Open items: (1) matio.tv says "Fallen", the catalog says "The Fallen"; (2) the prequel is "The Heather Oath: Two Blades" on matio.tv and "Two Blades: The Heather Oath" below; (3) "Three Flowers" is not on matio.tv; (4) five of the eight titles show 1 episode there and four have Spanish names, while the page says English-language series. Decide which titles you sell as full seasons.</div>
   </div>
 </section>
 
 <!-- CATALOG -->
 <section id="catalog" class="border-b-2 border-neutral-900" aria-labelledby="h-catalog">
   <div class="mx-auto max-w-6xl px-4 py-12 md:py-16">
-    <span class="wf-tag">[SECTION 03 · AVAILABLE CATALOG]</span>
+
     <h2 id="h-catalog" class="mt-4 max-w-3xl text-3xl font-black tracking-tight sm:text-4xl">Available now: four series</h2>
     <p class="mt-4 max-w-3xl text-lg leading-relaxed text-neutral-800">Each title plays on <a class="underline underline-offset-4" href="https://www.youtube.com/@Matio_tv" rel="noopener" target="_blank">@Matio_tv</a>, so you can watch episodes before you ask for screeners. View counts are YouTube Studio figures.</p>
     <div class="mt-8 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
@@ -501,7 +490,6 @@
           </div>
         </article>
     </div>
-    <div class="wf-note mt-6"><b>WIREFRAME NOTE</b>"Request Screener" adds the title to the form at the bottom. The 166,043-view episode is shown under The Scarlet Oath: confirm it belongs to that series. Season length says "multi-episode" everywhere except The Scarlet Oath (13 episodes on matio.tv).</div>
 
   </div>
 </section>
@@ -509,7 +497,7 @@
 <!-- RIGHTS -->
 <section id="rights" class="border-b-2 border-neutral-900 bg-neutral-50" aria-labelledby="h-rights">
   <div class="mx-auto max-w-6xl px-4 py-12 md:py-16">
-    <span class="wf-tag">[SECTION 04 · LICENSING TERMS &#38; RIGHTS]</span>
+
     <h2 id="h-rights" class="mt-4 max-w-3xl text-3xl font-black tracking-tight sm:text-4xl">Licensing terms and rights</h2>
     <p class="mt-4 max-w-3xl text-lg leading-relaxed text-neutral-800">Rights are split by media (AVOD, FAST, SVOD), territory and window. Choose the license type to see what you receive and what Matio Studios keeps.</p>
     <div class="mt-8" data-tabs>
@@ -538,7 +526,6 @@
         <p class="mt-2 text-neutral-800">The US Copyright Office's January 2025 report finds that purely machine-generated material is not protected by copyright, while human contribution is. Your legal team will ask who wrote, selected and edited each title. The record answers that. <a class="underline underline-offset-4" href="https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf" rel="noopener" target="_blank">Read the report ↗</a></p>
       </div>
     </div>
-    <div class="wf-note mt-6"><b>WIREFRAME NOTE</b>LEGAL REVIEW REQUIRED before launch: rights wording, holdbacks and the phrase "chain of title". The "ownership record" line is an unconfirmed claim: keep it only if the documents exist for every title. Commissioned rights moved to production.html.</div>
 
   </div>
 </section>
@@ -546,7 +533,7 @@
 <!-- SPECS -->
 <section id="specs" class="border-b-2 border-neutral-900" aria-labelledby="h-specs">
   <div class="mx-auto max-w-4xl px-4 py-12 md:py-16">
-    <span class="wf-tag">[SECTION 05 · DELIVERY &#38; TECHNICAL SPECS]</span>
+
     <h2 id="h-specs" class="mt-4 max-w-3xl text-3xl font-black tracking-tight sm:text-4xl">Delivery specs</h2>
     <p class="mt-4 max-w-3xl text-lg leading-relaxed text-neutral-800">Every catalog title is delivered as one package. If your platform needs another spec, note it in the request form.</p>
     <div class="mt-8 overflow-hidden border-2 border-neutral-900 bg-white">
@@ -565,7 +552,6 @@
         </tbody>
       </table>
     </div>
-    <div class="wf-note mt-6"><b>WIREFRAME NOTE</b>Reference table, so values stay exact. Confirm every item exists for every title, especially M&#38;E stems, textless versions and the cue sheet.</div>
 
   </div>
 </section>
@@ -573,7 +559,7 @@
 <!-- FAQ -->
 <section id="faq" class="border-b-2 border-neutral-900 bg-neutral-50" aria-labelledby="h-faq">
   <div class="mx-auto max-w-4xl px-4 py-12 md:py-16">
-    <span class="wf-tag">[SECTION 06 · LICENSING FAQ]</span>
+
     <div class="mt-4 flex flex-wrap items-end justify-between gap-3">
       <h2 id="h-faq" class=" text-3xl font-black tracking-tight sm:text-4xl">Licensing questions</h2>
       <button type="button" id="faqToggle" class="btn-secondary !py-2 text-sm">Expand all</button>
@@ -634,7 +620,6 @@
           <div class="border-t border-dashed border-neutral-400 px-4 pb-5 pt-4 text-neutral-800 sm:px-5 leading-relaxed">Fees are quoted per title, territory, media and window. Send the titles and the window you need and we reply with a quote.</div>
         </details>
     </div>
-    <div class="wf-note mt-6"><b>WIREFRAME NOTE</b>Six Q&#38;As, mirrored word for word in the FAQPage JSON-LD. Fees are mentioned once, in Q06, as a quote basis. The per-minute production benchmark lives in the Production FAQ.</div>
 
   </div>
 </section>
@@ -650,13 +635,12 @@
 <!-- INQUIRY -->
 <section id="inquiry" class="border-b-2 border-neutral-900 bg-neutral-50" aria-labelledby="h-form">
   <div class="mx-auto max-w-6xl px-4 py-12 md:py-16">
-    <span class="wf-tag">[SECTION 07 · SCREENER &#38; LICENSING REQUEST]</span>
+
     <div class="mt-4 grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
       <div>
         <h2 id="h-form" class=" text-3xl font-black tracking-tight sm:text-4xl">Request screeners</h2>
         <p class="mt-4 max-w-3xl text-lg leading-relaxed text-neutral-800">Select the titles and tell us the territories and window. We reply with private screener links and a license quote.</p>
-        <p class="mt-6 text-sm text-neutral-700">Prefer email? <a href="#" data-wf-link class="font-semibold underline"><span class="ph" data-ph>[licensing@matiostudios.com]</span></a></p>
-        <div class="wf-note mt-6"><b>WIREFRAME NOTE</b>Form is not connected: choose the handler (email service, CRM, Formspree) and add a privacy line before launch. Production briefs use the form on production.html.</div>
+        <p class="mt-6 text-sm text-neutral-700">Prefer email? <span class="font-semibold"><span class="ph" data-ph>[licensing@matiostudios.com]</span></span></p>
       </div>
       <form id="inqForm" data-wf-form class="border-2 border-neutral-900 bg-white p-5 sm:p-6" novalidate>
         <div class="grid gap-4 sm:grid-cols-2">
@@ -687,7 +671,7 @@
         </div>
         <div class="mt-4"><label class="block text-sm font-semibold" for="f-msg">Message</label><textarea id="f-msg" name="message" rows="3" class="mt-1 w-full border-2 border-neutral-900 p-2.5" placeholder="Launch date, ad-break requirements, anything else"></textarea></div>
         <button type="submit" class="btn-primary mt-5 w-full sm:w-auto">Request Screeners</button>
-        <div data-done class="mt-4 hidden border-2 border-dashed border-neutral-900 bg-neutral-50 p-3 font-mono text-sm" role="status">[WIREFRAME] Form validated. Nothing was sent: connect a handler first.</div>
+        <div data-done class="mt-4 hidden border-2 border-dashed border-neutral-900 bg-neutral-50 p-3 font-mono text-sm" role="status">Form checked. Nothing was sent: the form is not connected yet.</div>
       </form>
     </div>
 
@@ -699,13 +683,12 @@
 <!-- ======================= SHARED FOOTER ======================= -->
 <footer class="bg-neutral-900 text-neutral-200" aria-label="Footer">
   <div class="mx-auto max-w-6xl px-4 py-10">
-    <span class="wf-tag !bg-white !text-neutral-900">[SECTION 08 · SHARED FOOTER]</span>
-    <div class="mt-5 grid gap-8 md:grid-cols-[1.4fr_1fr_1fr]">
+    <div class="grid gap-8 md:grid-cols-[1.4fr_1fr_1fr]">
       <div>
         <p class="text-lg font-black tracking-[0.18em] text-white">MATIO&nbsp;STUDIOS</p>
         <p class="mt-2 text-white">AI-native drama series studio</p>
         <p class="mt-3 max-w-sm text-sm text-neutral-400">Matio Studios produces the series. They stream on matio.tv and play on YouTube at @Matio_tv.</p>
-        <p class="mt-3 text-sm">Licensing and production: <a href="#" data-wf-link class="underline underline-offset-4"><span class="ph" data-ph>[licensing@matiostudios.com]</span></a></p>
+        <p class="mt-3 text-sm">Licensing and production: <span><span class="ph" data-ph>[licensing@matiostudios.com]</span></span></p>
       </div>
       <nav aria-label="Studio pages, footer"><p class="font-mono text-xs uppercase text-neutral-400">Studio</p>
         <ul class="mt-3 space-y-2 text-sm"><li><a class="underline underline-offset-4" href="index.html">Home</a></li><li><a class="underline underline-offset-4" href="licensing.html">Licensing</a></li><li><a class="underline underline-offset-4" href="production.html">Production</a></li><li><a class="underline underline-offset-4" href="audience.html">Audience Data</a></li></ul></nav>
@@ -715,20 +698,6 @@
     <p class="mt-8 border-t border-neutral-700 pt-4 font-mono text-xs text-neutral-400">© 2026 <span class="ph" data-ph>[Legal entity name]</span>. Channel figures: YouTube Studio, Jul 7 to Dec 10, 2026.</p>
   </div>
 </footer>
-
-<!-- ======================= WIREFRAME TOOLBAR ======================= -->
-<div id="wfBar" class="fixed bottom-3 right-3 z-[60] max-w-[calc(100vw-1.5rem)] border-2 border-neutral-900 bg-white font-mono text-xs shadow-[4px_4px_0_0_#171717]">
-  <div class="flex flex-wrap items-center gap-px">
-    <button id="tglNotes" type="button" class="px-3 py-2 hover:bg-neutral-100" aria-pressed="true">Notes: ON</button>
-    <button id="tglPh" type="button" class="border-l border-neutral-300 px-3 py-2 hover:bg-neutral-100" aria-pressed="true">Placeholders: ON</button>
-    <button id="tglList" type="button" class="border-l border-neutral-300 bg-neutral-900 px-3 py-2 text-white" aria-expanded="false" aria-controls="phPanel">Set before launch: <span id="phCount">0</span></button>
-  </div>
-  <div id="phPanel" class="hidden max-h-[50vh] w-[min(26rem,calc(100vw-2rem))] overflow-auto border-t-2 border-neutral-900 p-3">
-    <p class="mb-1 text-[11px] font-bold uppercase text-neutral-900">3 items to set before going live</p>
-    <p class="mb-2 text-[11px] text-neutral-500">The same 3 items on all four pages. Everything else is final copy. Click an item to jump to it.</p>
-    <ul id="phList" class="space-y-1"></ul>
-  </div>
-</div>
 <div id="toast" class="pointer-events-none fixed left-1/2 top-16 z-[70] hidden -translate-x-1/2 border-2 border-neutral-900 bg-white px-3 py-2 font-mono text-xs shadow-[4px_4px_0_0_#171717]" role="status"></div>
 
 <script>
@@ -746,39 +715,9 @@
     $$('#mobileNav a').forEach(function (a) { a.addEventListener('click', function () { mnav.classList.add('hidden'); menuBtn.setAttribute('aria-expanded', 'false'); }); });
   }
 
-  // Toast + wireframe-only links
+  // Toast for title selection feedback
   var toast = $('#toast'), tt;
   function say(msg) { toast.textContent = msg; toast.classList.remove('hidden'); clearTimeout(tt); tt = setTimeout(function () { toast.classList.add('hidden'); }, 2200); }
-  $$('a[data-wf-link]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); say('Wireframe: add the real email'); }); });
-
-  // Toolbar toggles
-  var notesBtn = $('#tglNotes'), phBtn = $('#tglPh'), listBtn = $('#tglList'), panel = $('#phPanel');
-  notesBtn.addEventListener('click', function () {
-    var off = document.body.classList.toggle('no-notes');
-    notesBtn.textContent = 'Notes: ' + (off ? 'OFF' : 'ON'); notesBtn.setAttribute('aria-pressed', String(!off));
-  });
-  phBtn.addEventListener('click', function () {
-    var off = document.body.classList.toggle('no-ph');
-    phBtn.textContent = 'Placeholders: ' + (off ? 'OFF' : 'ON'); phBtn.setAttribute('aria-pressed', String(!off));
-  });
-  listBtn.addEventListener('click', function () {
-    var open = panel.classList.toggle('hidden') === false; listBtn.setAttribute('aria-expanded', String(open));
-  });
-
-  // Placeholder inventory: [studio-domain] lives in <head>, the rest are highlighted in the page
-  var phs = $$('[data-ph]'), map = {};
-  phs.forEach(function (el) { var k = el.textContent.trim(); (map[k] = map[k] || []).push(el); });
-  $('#phCount').textContent = String(Object.keys(map).length + 1);
-  var list = $('#phList');
-  (function () { var li = document.createElement('li'); li.className = 'border border-neutral-300 px-2 py-1 text-neutral-700'; li.innerHTML = '<span class="font-bold">[studio-domain]</span> <span class="text-neutral-500">canonical, OG and JSON-LD URLs in the page head</span>'; list.appendChild(li); })();
-  Object.keys(map).sort().forEach(function (k) {
-    var li = document.createElement('li'), b = document.createElement('button');
-    b.type = 'button'; b.className = 'flex w-full justify-between gap-3 border border-neutral-300 px-2 py-1 text-left hover:bg-amber-50';
-    b.innerHTML = '<span></span><span class="text-neutral-500"></span>';
-    b.children[0].textContent = k; b.children[1].textContent = 'x' + map[k].length;
-    b.addEventListener('click', function () { map[k][0].scrollIntoView({ behavior: 'smooth', block: 'center' }); map[k].forEach(function (e) { e.style.outlineWidth = '3px'; setTimeout(function () { e.style.outlineWidth = ''; }, 1400); }); });
-    li.appendChild(b); list.appendChild(li);
-  });
 
   // FAQ expand all
   var faqBtn = $('#faqToggle'), faqs = $$('details.faq');

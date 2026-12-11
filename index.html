@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Matio Studios: AI-Native Drama Series Studio</title>
 <meta name="description" content="Matio Studios produces horizontal, English-language drama series. License a finished title or commission a series built to your slate.">
-<!-- WIREFRAME ONLY: remove the robots tag below at launch -->
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://[studio-domain]/">
 <meta property="og:type" content="website">
@@ -103,7 +102,7 @@
   :root { --ink:#171717; }
   body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--ink); }
   details > summary::-webkit-details-marker { display:none; }
-  /* wireframe image frame: crossed box */
+  /* image placeholder frame: crossed box */
   .frame { position:relative; display:flex; align-items:center; justify-content:center; background:
       linear-gradient(to top right, transparent calc(50% - 1px), #a3a3a3 calc(50% - 1px), #a3a3a3 calc(50% + 1px), transparent calc(50% + 1px)),
       linear-gradient(to bottom right, transparent calc(50% - 1px), #a3a3a3 calc(50% - 1px), #a3a3a3 calc(50% + 1px), transparent calc(50% + 1px)),
@@ -115,14 +114,6 @@
   .btn-secondary { background:#fff; color:#171717; }
   .btn-secondary:hover { background:#171717; color:#fff; }
   .btn-primary:focus-visible, .btn-secondary:focus-visible, a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible { outline:2px solid #171717; outline-offset:2px; }
-  /* placeholders */
-  .ph { font-family: ui-monospace, Menlo, Consolas, monospace; font-size:.92em; padding:0 .25em; background:#fef3c7; outline:1px dashed #b45309; outline-offset:-1px; white-space:normal; }
-  body.no-ph .ph { background:transparent; outline:none; font-family:inherit; font-size:inherit; padding:0; }
-  /* annotations */
-  .wf-tag { display:inline-block; background:#171717; color:#fff; font: 11px/1 ui-monospace, Menlo, Consolas, monospace; padding:.35rem .5rem; letter-spacing:.02em; }
-  .wf-note { border:1px dashed #737373; background:#fafafa; padding:.75rem .9rem; font: 12px/1.5 ui-monospace, Menlo, Consolas, monospace; color:#404040; }
-  .wf-note > b { display:inline-block; background:#e5e5e5; color:#171717; padding:0 .35rem; margin-right:.4rem; }
-  body.no-notes .wf-tag, body.no-notes .wf-note { display:none; }
   .nav-link[aria-current="true"] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
   [role="tab"][aria-selected="true"] { background:#171717; color:#fff; }
   .slider { scrollbar-width: thin; scrollbar-color:#171717 #e5e5e5; }
@@ -131,6 +122,8 @@
   .slide[aria-pressed="true"] .frame { outline:3px solid #171717; outline-offset:2px; }
   .sk-bar { background: repeating-linear-gradient(135deg,#e5e5e5 0 6px,#f5f5f5 6px 12px); }
   .nav-link[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+  /* business placeholders, shown as plain text */
+  .ph { white-space: normal; }
 </style>
 </head>
 
@@ -168,8 +161,7 @@
 <!-- HERO -->
 <section id="hero" class="border-b-2 border-neutral-900 bg-neutral-50" aria-labelledby="h1">
   <div class="mx-auto max-w-6xl px-4 py-16 md:py-24">
-    <span class="wf-tag">[SECTION 01 · HERO]</span>
-    <div class="mt-8 max-w-3xl">
+    <div class="max-w-3xl">
       <p class="font-mono text-xs uppercase tracking-wider text-neutral-600">Matio Studios</p>
       <h1 id="h1" class="mt-4 text-4xl font-black leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">AI-native drama series studio</h1>
       <p class="mt-6 text-lg leading-relaxed text-neutral-800 md:text-xl">We write and produce horizontal, English-language drama series for streaming platforms and FAST channels. License a finished title, or commission a series built to your slate.</p>
@@ -178,14 +170,13 @@
         <a href="production.html" class="btn-secondary">Commission Turnkey Series</a>
       </div>
     </div>
-    <div class="wf-note mt-10 max-w-3xl"><b>WIREFRAME NOTE</b>Home is a switchboard: who we are, two paths, a glimpse of titles and data. Details live on the three inner pages.</div>
   </div>
 </section>
 
 <!-- TRACKS -->
 <section id="tracks" class="border-b-2 border-neutral-900" aria-labelledby="h-tracks">
   <div class="mx-auto max-w-6xl px-4 py-12 md:py-16">
-    <span class="wf-tag">[SECTION 02 · TWO WAYS TO WORK WITH US]</span>
+
     <h2 id="h-tracks" class="mt-4 max-w-3xl text-3xl font-black tracking-tight sm:text-4xl">Two ways to work with us</h2>
     <div class="mt-8 grid gap-6 md:grid-cols-2">
       <a href="licensing.html" class="group flex flex-col border-2 border-neutral-900 p-6 hover:bg-neutral-50">
@@ -208,7 +199,6 @@
 <!-- TITLES -->
 <section id="titles" class="border-b-2 border-neutral-900 bg-neutral-50" aria-labelledby="h-titles">
   <div class="mx-auto max-w-6xl px-4 py-10 md:py-12">
-    <span class="wf-tag">[SECTION 03 · TITLE PREVIEW]</span>
     <div class="mt-5 flex items-end justify-between gap-4">
       <div>
         <h2 id="h-titles" class="font-mono text-xs font-bold uppercase tracking-[0.2em] text-neutral-900">Selected titles from matio.tv</h2>
@@ -297,7 +287,7 @@
 <!-- PROOF BAR -->
 <section id="proof" class="border-b-2 border-neutral-900" aria-labelledby="h-proof">
   <div class="mx-auto max-w-6xl px-4 py-12 md:py-16">
-    <span class="wf-tag">[SECTION 04 · AUDIENCE PROOF BAR]</span>
+
     <h2 id="h-proof" class="mt-4 font-mono text-xs font-bold uppercase tracking-[0.2em]">On YouTube, Jul 7 to Dec 10, 2026</h2>
     <div class="mt-6">
     <dl class="grid grid-cols-2 gap-x-6 gap-y-8 border-t-2 border-neutral-900 pt-6 md:grid-cols-4" aria-label="YouTube Studio figures">
@@ -311,7 +301,6 @@
       <p class="font-mono text-[11px] text-neutral-500">YouTube Studio data. Organic YouTube audience, not a guarantee on another platform.</p>
       <a href="audience.html" class="font-semibold underline underline-offset-4">Inspect Full Audience Data →</a>
     </div>
-    <div class="wf-note mt-6"><b>WIREFRAME NOTE</b>"$15.92 RPM" is labeled with its source (the 155-min cut) rather than "peak RPM": we only have RPM for a few releases, so "peak" cannot be proven.</div>
 
   </div>
 </section>
@@ -321,13 +310,12 @@
 <!-- ======================= SHARED FOOTER ======================= -->
 <footer class="bg-neutral-900 text-neutral-200" aria-label="Footer">
   <div class="mx-auto max-w-6xl px-4 py-10">
-    <span class="wf-tag !bg-white !text-neutral-900">[SECTION 05 · SHARED FOOTER]</span>
-    <div class="mt-5 grid gap-8 md:grid-cols-[1.4fr_1fr_1fr]">
+    <div class="grid gap-8 md:grid-cols-[1.4fr_1fr_1fr]">
       <div>
         <p class="text-lg font-black tracking-[0.18em] text-white">MATIO&nbsp;STUDIOS</p>
         <p class="mt-2 text-white">AI-native drama series studio</p>
         <p class="mt-3 max-w-sm text-sm text-neutral-400">Matio Studios produces the series. They stream on matio.tv and play on YouTube at @Matio_tv.</p>
-        <p class="mt-3 text-sm">Licensing and production: <a href="#" data-wf-link class="underline underline-offset-4"><span class="ph" data-ph>[licensing@matiostudios.com]</span></a></p>
+        <p class="mt-3 text-sm">Licensing and production: <span><span class="ph" data-ph>[licensing@matiostudios.com]</span></span></p>
       </div>
       <nav aria-label="Studio pages, footer"><p class="font-mono text-xs uppercase text-neutral-400">Studio</p>
         <ul class="mt-3 space-y-2 text-sm"><li><a class="underline underline-offset-4" href="index.html">Home</a></li><li><a class="underline underline-offset-4" href="licensing.html">Licensing</a></li><li><a class="underline underline-offset-4" href="production.html">Production</a></li><li><a class="underline underline-offset-4" href="audience.html">Audience Data</a></li></ul></nav>
@@ -337,20 +325,6 @@
     <p class="mt-8 border-t border-neutral-700 pt-4 font-mono text-xs text-neutral-400">© 2026 <span class="ph" data-ph>[Legal entity name]</span>. Channel figures: YouTube Studio, Jul 7 to Dec 10, 2026.</p>
   </div>
 </footer>
-
-<!-- ======================= WIREFRAME TOOLBAR ======================= -->
-<div id="wfBar" class="fixed bottom-3 right-3 z-[60] max-w-[calc(100vw-1.5rem)] border-2 border-neutral-900 bg-white font-mono text-xs shadow-[4px_4px_0_0_#171717]">
-  <div class="flex flex-wrap items-center gap-px">
-    <button id="tglNotes" type="button" class="px-3 py-2 hover:bg-neutral-100" aria-pressed="true">Notes: ON</button>
-    <button id="tglPh" type="button" class="border-l border-neutral-300 px-3 py-2 hover:bg-neutral-100" aria-pressed="true">Placeholders: ON</button>
-    <button id="tglList" type="button" class="border-l border-neutral-300 bg-neutral-900 px-3 py-2 text-white" aria-expanded="false" aria-controls="phPanel">Set before launch: <span id="phCount">0</span></button>
-  </div>
-  <div id="phPanel" class="hidden max-h-[50vh] w-[min(26rem,calc(100vw-2rem))] overflow-auto border-t-2 border-neutral-900 p-3">
-    <p class="mb-1 text-[11px] font-bold uppercase text-neutral-900">3 items to set before going live</p>
-    <p class="mb-2 text-[11px] text-neutral-500">The same 3 items on all four pages. Everything else is final copy. Click an item to jump to it.</p>
-    <ul id="phList" class="space-y-1"></ul>
-  </div>
-</div>
 <div id="toast" class="pointer-events-none fixed left-1/2 top-16 z-[70] hidden -translate-x-1/2 border-2 border-neutral-900 bg-white px-3 py-2 font-mono text-xs shadow-[4px_4px_0_0_#171717]" role="status"></div>
 
 <script>
@@ -368,39 +342,9 @@
     $$('#mobileNav a').forEach(function (a) { a.addEventListener('click', function () { mnav.classList.add('hidden'); menuBtn.setAttribute('aria-expanded', 'false'); }); });
   }
 
-  // Toast + wireframe-only links
+  // Toast for title selection feedback
   var toast = $('#toast'), tt;
   function say(msg) { toast.textContent = msg; toast.classList.remove('hidden'); clearTimeout(tt); tt = setTimeout(function () { toast.classList.add('hidden'); }, 2200); }
-  $$('a[data-wf-link]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); say('Wireframe: add the real email'); }); });
-
-  // Toolbar toggles
-  var notesBtn = $('#tglNotes'), phBtn = $('#tglPh'), listBtn = $('#tglList'), panel = $('#phPanel');
-  notesBtn.addEventListener('click', function () {
-    var off = document.body.classList.toggle('no-notes');
-    notesBtn.textContent = 'Notes: ' + (off ? 'OFF' : 'ON'); notesBtn.setAttribute('aria-pressed', String(!off));
-  });
-  phBtn.addEventListener('click', function () {
-    var off = document.body.classList.toggle('no-ph');
-    phBtn.textContent = 'Placeholders: ' + (off ? 'OFF' : 'ON'); phBtn.setAttribute('aria-pressed', String(!off));
-  });
-  listBtn.addEventListener('click', function () {
-    var open = panel.classList.toggle('hidden') === false; listBtn.setAttribute('aria-expanded', String(open));
-  });
-
-  // Placeholder inventory: [studio-domain] lives in <head>, the rest are highlighted in the page
-  var phs = $$('[data-ph]'), map = {};
-  phs.forEach(function (el) { var k = el.textContent.trim(); (map[k] = map[k] || []).push(el); });
-  $('#phCount').textContent = String(Object.keys(map).length + 1);
-  var list = $('#phList');
-  (function () { var li = document.createElement('li'); li.className = 'border border-neutral-300 px-2 py-1 text-neutral-700'; li.innerHTML = '<span class="font-bold">[studio-domain]</span> <span class="text-neutral-500">canonical, OG and JSON-LD URLs in the page head</span>'; list.appendChild(li); })();
-  Object.keys(map).sort().forEach(function (k) {
-    var li = document.createElement('li'), b = document.createElement('button');
-    b.type = 'button'; b.className = 'flex w-full justify-between gap-3 border border-neutral-300 px-2 py-1 text-left hover:bg-amber-50';
-    b.innerHTML = '<span></span><span class="text-neutral-500"></span>';
-    b.children[0].textContent = k; b.children[1].textContent = 'x' + map[k].length;
-    b.addEventListener('click', function () { map[k][0].scrollIntoView({ behavior: 'smooth', block: 'center' }); map[k].forEach(function (e) { e.style.outlineWidth = '3px'; setTimeout(function () { e.style.outlineWidth = ''; }, 1400); }); });
-    li.appendChild(b); list.appendChild(li);
-  });
 
   // FAQ expand all
   var faqBtn = $('#faqToggle'), faqs = $$('details.faq');
