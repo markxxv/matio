@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matio Studios: AI-Native Drama Series Studio</title>
+<meta name="description" content="Matio Studios produces horizontal, English-language drama series. License a finished title or commission a series built to your slate.">
+<!-- WIREFRAME ONLY: remove the robots tag below at launch -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://[studio-domain]/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Matio Studios">
+<meta property="og:title" content="Matio Studios: AI-Native Drama Series Studio">
+<meta property="og:description" content="Matio Studios produces horizontal, English-language drama series. License a finished title or commission a series built to your slate.">
+<meta property="og:url" content="https://[studio-domain]/">
+<meta property="og:image" content="https://[studio-domain]/img/og-1200x630.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Matio Studios: AI-Native Drama Series Studio">
+<meta name="twitter:description" content="Matio Studios produces horizontal, English-language drama series. License a finished title or commission a series built to your slate.">
+<meta name="twitter:image" content="https://[studio-domain]/img/og-1200x630.jpg">
+
+<!-- JSON-LD. Set before launch: [studio-domain], [Legal entity name], [licensing@matiostudios.com]. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://[studio-domain]/#org",
+      "name": "Matio Studios",
+      "alternateName": [
+        "Matio Studio"
+      ],
+      "legalName": "[Legal entity name]",
+      "url": "https://[studio-domain]/",
+      "logo": "https://[studio-domain]/logo.png",
+      "description": "Matio Studios is an AI-native drama series studio. It produces horizontal, English-language drama series for licensing and produces series to a platform's brief. From Jul 7 to Dec 10, 2026, its YouTube channel earned 2.87M views and 429.5K watch hours (YouTube Studio).",
+      "knowsAbout": [
+        "AI-native drama series production",
+        "drama series licensing",
+        "horizontal drama series",
+        "dark romance drama",
+        "serialized storytelling",
+        "audience retention"
+      ],
+      "brand": {
+        "@id": "https://matio.tv/#platform"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "licensing and production inquiries",
+        "email": "[licensing@matiostudios.com]",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.youtube.com/@Matio_tv",
+        "https://matio.tv/"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://matio.tv/#platform",
+      "name": "Matio",
+      "url": "https://matio.tv/",
+      "description": "Matio is a streaming service for original drama series produced by Matio Studios.",
+      "parentOrganization": {
+        "@id": "https://[studio-domain]/#org"
+      },
+      "sameAs": [
+        "https://www.youtube.com/@Matio_tv"
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://[studio-domain]/#website",
+  "url": "https://[studio-domain]/",
+  "name": "Matio Studios",
+  "publisher": {
+    "@id": "https://[studio-domain]/#org"
+  },
+  "inLanguage": "en"
+}
+</script>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: { extend: { fontFamily: {
+      sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif'],
+      mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Consolas', 'Liberation Mono', 'monospace']
+    } } }
+  }
+</script>
+<style>
+  :root { --ink:#171717; }
+  body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--ink); }
+  details > summary::-webkit-details-marker { display:none; }
+  /* wireframe image frame: crossed box */
+  .frame { position:relative; display:flex; align-items:center; justify-content:center; background:
+      linear-gradient(to top right, transparent calc(50% - 1px), #a3a3a3 calc(50% - 1px), #a3a3a3 calc(50% + 1px), transparent calc(50% + 1px)),
+      linear-gradient(to bottom right, transparent calc(50% - 1px), #a3a3a3 calc(50% - 1px), #a3a3a3 calc(50% + 1px), transparent calc(50% + 1px)),
+      #f5f5f5; }
+  .frame-label { background:#fff; border:1px solid #171717; padding:.25rem .5rem; font: 11px/1.3 ui-monospace, Menlo, Consolas, monospace; text-align:center; max-width:90%; }
+  .btn-primary, .btn-secondary { display:inline-flex; align-items:center; justify-content:center; padding:.7rem 1.1rem; font-weight:600; font-size:.95rem; border:2px solid #171717; transition: background .15s, color .15s; cursor:pointer; text-align:center; }
+  .btn-primary { background:#171717; color:#fff; }
+  .btn-primary:hover { background:#fff; color:#171717; }
+  .btn-secondary { background:#fff; color:#171717; }
+  .btn-secondary:hover { background:#171717; color:#fff; }
+  .btn-primary:focus-visible, .btn-secondary:focus-visible, a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible { outline:2px solid #171717; outline-offset:2px; }
+  /* placeholders */
+  .ph { font-family: ui-monospace, Menlo, Consolas, monospace; font-size:.92em; padding:0 .25em; background:#fef3c7; outline:1px dashed #b45309; outline-offset:-1px; white-space:normal; }
+  body.no-ph .ph { background:transparent; outline:none; font-family:inherit; font-size:inherit; padding:0; }
+  /* annotations */
+  .wf-tag { display:inline-block; background:#171717; color:#fff; font: 11px/1 ui-monospace, Menlo, Consolas, monospace; padding:.35rem .5rem; letter-spacing:.02em; }
+  .wf-note { border:1px dashed #737373; background:#fafafa; padding:.75rem .9rem; font: 12px/1.5 ui-monospace, Menlo, Consolas, monospace; color:#404040; }
+  .wf-note > b { display:inline-block; background:#e5e5e5; color:#171717; padding:0 .35rem; margin-right:.4rem; }
+  body.no-notes .wf-tag, body.no-notes .wf-note { display:none; }
+  .nav-link[aria-current="true"] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+  [role="tab"][aria-selected="true"] { background:#171717; color:#fff; }
+  .slider { scrollbar-width: thin; scrollbar-color:#171717 #e5e5e5; }
+  .slider::-webkit-scrollbar { height:6px; } .slider::-webkit-scrollbar-track { background:#e5e5e5; } .slider::-webkit-scrollbar-thumb { background:#171717; }
+  .slide[aria-pressed="true"] .sel-chip { display:block; }
+  .slide[aria-pressed="true"] .frame { outline:3px solid #171717; outline-offset:2px; }
+  .sk-bar { background: repeating-linear-gradient(135deg,#e5e5e5 0 6px,#f5f5f5 6px 12px); }
+  .nav-link[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+</style>
+</head>
+
+<body class="bg-white text-neutral-900 antialiased">
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-[100] focus:bg-white focus:p-2 focus:outline focus:outline-2">Skip to content</a>
+
+<!-- ======================= SHARED NAV ======================= -->
+<header class="sticky top-0 z-50 border-b-2 border-neutral-900 bg-white">
+  <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
+    <a href="index.html" class="flex items-baseline gap-2" aria-label="Matio Studios, home" aria-current="page">
+      <span class="text-base font-black tracking-[0.12em] sm:text-lg sm:tracking-[0.18em]">MATIO&nbsp;STUDIOS</span>
+    </a>
+    <nav class="hidden items-center gap-7 text-sm font-medium md:flex" aria-label="Studio pages">
+      <a class="nav-link" href="licensing.html">Licensing</a>
+      <a class="nav-link" href="production.html">Production</a>
+      <a class="nav-link" href="audience.html">Audience Data</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="licensing.html#inquiry" class="btn-primary whitespace-nowrap !px-3 !py-2 text-sm"><span class="sm:hidden">Screener</span><span class="hidden sm:inline">Request Screener</span></a>
+      <button id="menuBtn" type="button" class="border-2 border-neutral-900 px-3 py-2 font-mono text-xs md:hidden" aria-expanded="false" aria-controls="mobileNav">MENU</button>
+    </div>
+  </div>
+  <nav id="mobileNav" class="hidden border-t border-neutral-300 bg-neutral-50 md:hidden" aria-label="Studio pages (mobile)">
+    <div class="mx-auto grid max-w-6xl gap-px px-4 py-3 text-sm font-medium">
+      <a class="nav-link py-2" href="index.html" aria-current="page">Home</a>
+      <a class="nav-link py-2" href="licensing.html">Licensing</a>
+      <a class="nav-link py-2" href="production.html">Production</a>
+      <a class="nav-link py-2" href="audience.html">Audience Data</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section id="hero" class="border-b-2 border-neutral-900 bg-neutral-50" aria-labelledby="h1">
+  <div class="mx-auto max-w-6xl px-4 py-16 md:py-24">
+    <span class="wf-tag">[SECTION 01 · HERO]</span>
+    <div class="mt-8 max-w-3xl">
+      <p class="font-mono text-xs uppercase tracking-wider text-neutral-600">Matio Studios</p>
+      <h1 id="h1" class="mt-4 text-4xl font-black leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">AI-native drama series studio</h1>
+      <p class="mt-6 text-lg leading-relaxed text-neutral-800 md:text-xl">We write and produce horizontal, English-language drama series for streaming platforms and FAST channels. License a finished title, or commission a series built to your slate.</p>
+      <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+        <a href="licensing.html" class="btn-primary">License Existing Series</a>
+        <a href="production.html" class="btn-secondary">Commission Turnkey Series</a>
+      </div>
+    </div>
+    <div class="wf-note mt-10 max-w-3xl"><b>WIREFRAME NOTE</b>Home is a switchboard: who we are, two paths, a glimpse of titles and data. Details live on the three inner pages.</div>
+  </div>
+</section>
+
+<!-- TRACKS -->
+<section id="tracks" class="border-b-2 border-neutral-900" aria-labelledby="h-tracks">
+  <div class="mx-auto max-w-6xl px-4 py-12 md:py-16">
+    <span class="wf-tag">[SECTION 02 · TWO WAYS TO WORK WITH US]</span>
+    <h2 id="h-tracks" class="mt-4 max-w-3xl text-3xl font-black tracking-tight sm:text-4xl">Two ways to work with us</h2>
+    <div class="mt-8 grid gap-6 md:grid-cols-2">
+      <a href="licensing.html" class="group flex flex-col border-2 border-neutral-900 p-6 hover:bg-neutral-50">
+        <p class="font-mono text-[11px] uppercase text-neutral-500">Licensing</p>
+        <h3 class="mt-1 text-2xl font-black">Ready-to-license catalog</h3>
+        <p class="mt-3 text-neutral-800">Finished series for FAST, AVOD and SVOD schedules. Non-exclusive or exclusive, by territory and window, with a full delivery package and chain-of-title documents.</p>
+        <span class="mt-6 font-semibold underline underline-offset-4">See the catalog →</span>
+      </a>
+      <a href="production.html" class="group flex flex-col border-2 border-neutral-900 p-6 hover:bg-neutral-50">
+        <p class="font-mono text-[11px] uppercase text-neutral-500">Production</p>
+        <h3 class="mt-1 text-2xl font-black">Turnkey series production</h3>
+        <p class="mt-3 text-neutral-800">A series produced to your brief, from series bible to final masters, with retention planned in the script. A finished pilot in 2 weeks, before the season is made.</p>
+        <span class="mt-6 font-semibold underline underline-offset-4">See how we produce →</span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- TITLES -->
+<section id="titles" class="border-b-2 border-neutral-900 bg-neutral-50" aria-labelledby="h-titles">
+  <div class="mx-auto max-w-6xl px-4 py-10 md:py-12">
+    <span class="wf-tag">[SECTION 03 · TITLE PREVIEW]</span>
+    <div class="mt-5 flex items-end justify-between gap-4">
+      <div>
+        <h2 id="h-titles" class="font-mono text-xs font-bold uppercase tracking-[0.2em] text-neutral-900">Selected titles from matio.tv</h2>
+        <p class="mt-2 text-sm text-neutral-600">Each poster opens the licensing catalog.</p>
+      </div>
+      <div class="flex shrink-0 items-center gap-2"><button type="button" data-prev class="h-10 w-10 border-2 border-neutral-900 bg-white font-mono text-lg leading-none hover:bg-neutral-900 hover:text-white disabled:cursor-not-allowed disabled:border-neutral-300 disabled:text-neutral-300 disabled:hover:bg-white disabled:hover:text-neutral-300" aria-label="Previous titles">←</button>
+        <button type="button" data-next class="h-10 w-10 border-2 border-neutral-900 bg-white font-mono text-lg leading-none hover:bg-neutral-900 hover:text-white disabled:cursor-not-allowed disabled:border-neutral-300 disabled:text-neutral-300 disabled:hover:bg-white disabled:hover:text-neutral-300" aria-label="Next titles">→</button></div>
+    </div>
+    <div data-slider class="slider mt-5 flex snap-x gap-4 overflow-x-auto scroll-smooth pb-4" role="region" aria-label="Titles from matio.tv" tabindex="0">
+      <a href="licensing.html#titles" class="slide group block w-[132px] shrink-0 snap-start text-left sm:w-[156px]" aria-label="The Prophecy, Epic Fantasy. Open the licensing catalog">
+        <span class="frame relative flex aspect-[2/3] overflow-hidden rounded-lg border-2 border-neutral-900 transition group-hover:-translate-y-0.5 group-hover:shadow-[4px_4px_0_0_#171717]">
+          <span class="absolute left-2 top-2 z-10 rounded bg-neutral-900 px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-white">NEW</span>
+          <span class="sel-chip absolute right-2 top-2 z-10 hidden rounded bg-white px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-neutral-900 ring-1 ring-neutral-900">✓ ADDED</span>
+          <span class="frame-label !text-[10px]">[2:3 POSTER]</span>
+        </span>
+        <span class="mt-2 block text-sm font-bold leading-snug">The Prophecy</span>
+        <span class="mt-0.5 block font-mono text-[11px] uppercase tracking-wide text-neutral-500">Epic Fantasy</span>
+      </a>
+      <a href="licensing.html#titles" class="slide group block w-[132px] shrink-0 snap-start text-left sm:w-[156px]" aria-label="Fallen, Dark Romance. Open the licensing catalog">
+        <span class="frame relative flex aspect-[2/3] overflow-hidden rounded-lg border-2 border-neutral-900 transition group-hover:-translate-y-0.5 group-hover:shadow-[4px_4px_0_0_#171717]">
+          <span class="absolute left-2 top-2 z-10 rounded bg-neutral-900 px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-white">NEW</span>
+          <span class="sel-chip absolute right-2 top-2 z-10 hidden rounded bg-white px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-neutral-900 ring-1 ring-neutral-900">✓ ADDED</span>
+          <span class="frame-label !text-[10px]">[2:3 POSTER]</span>
+        </span>
+        <span class="mt-2 block text-sm font-bold leading-snug">Fallen</span>
+        <span class="mt-0.5 block font-mono text-[11px] uppercase tracking-wide text-neutral-500">Dark Romance</span>
+      </a>
+      <a href="licensing.html#titles" class="slide group block w-[132px] shrink-0 snap-start text-left sm:w-[156px]" aria-label="Second Hand, Sci-Fi. Open the licensing catalog">
+        <span class="frame relative flex aspect-[2/3] overflow-hidden rounded-lg border-2 border-neutral-900 transition group-hover:-translate-y-0.5 group-hover:shadow-[4px_4px_0_0_#171717]">
+          <span class="absolute left-2 top-2 z-10 rounded bg-neutral-900 px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-white">NEW</span>
+          <span class="sel-chip absolute right-2 top-2 z-10 hidden rounded bg-white px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-neutral-900 ring-1 ring-neutral-900">✓ ADDED</span>
+          <span class="frame-label !text-[10px]">[2:3 POSTER]</span>
+        </span>
+        <span class="mt-2 block text-sm font-bold leading-snug">Second Hand</span>
+        <span class="mt-0.5 block font-mono text-[11px] uppercase tracking-wide text-neutral-500">Sci-Fi</span>
+      </a>
+      <a href="licensing.html#titles" class="slide group block w-[132px] shrink-0 snap-start text-left sm:w-[156px]" aria-label="The Scarlet Oath, Dark Romance. Open the licensing catalog">
+        <span class="frame relative flex aspect-[2/3] overflow-hidden rounded-lg border-2 border-neutral-900 transition group-hover:-translate-y-0.5 group-hover:shadow-[4px_4px_0_0_#171717]">
+          <span class="absolute left-2 top-2 z-10 rounded bg-neutral-900 px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-white">NEW</span>
+          <span class="sel-chip absolute right-2 top-2 z-10 hidden rounded bg-white px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-neutral-900 ring-1 ring-neutral-900">✓ ADDED</span>
+          <span class="frame-label !text-[10px]">[2:3 POSTER]</span>
+        </span>
+        <span class="mt-2 block text-sm font-bold leading-snug">The Scarlet Oath</span>
+        <span class="mt-0.5 block font-mono text-[11px] uppercase tracking-wide text-neutral-500">Dark Romance</span>
+      </a>
+      <a href="licensing.html#titles" class="slide group block w-[132px] shrink-0 snap-start text-left sm:w-[156px]" aria-label="Morelli, Drama. Open the licensing catalog">
+        <span class="frame relative flex aspect-[2/3] overflow-hidden rounded-lg border-2 border-neutral-900 transition group-hover:-translate-y-0.5 group-hover:shadow-[4px_4px_0_0_#171717]">
+          <span class="absolute left-2 top-2 z-10 rounded bg-neutral-900 px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-white">NEW</span>
+          <span class="sel-chip absolute right-2 top-2 z-10 hidden rounded bg-white px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-neutral-900 ring-1 ring-neutral-900">✓ ADDED</span>
+          <span class="frame-label !text-[10px]">[2:3 POSTER]</span>
+        </span>
+        <span class="mt-2 block text-sm font-bold leading-snug">Morelli</span>
+        <span class="mt-0.5 block font-mono text-[11px] uppercase tracking-wide text-neutral-500">Drama</span>
+      </a>
+      <a href="licensing.html#titles" class="slide group block w-[132px] shrink-0 snap-start text-left sm:w-[156px]" aria-label="El Cartero del Mundo, Adventure. Open the licensing catalog">
+        <span class="frame relative flex aspect-[2/3] overflow-hidden rounded-lg border-2 border-neutral-900 transition group-hover:-translate-y-0.5 group-hover:shadow-[4px_4px_0_0_#171717]">
+          <span class="absolute left-2 top-2 z-10 rounded bg-neutral-900 px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-white">NEW</span>
+          <span class="sel-chip absolute right-2 top-2 z-10 hidden rounded bg-white px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-neutral-900 ring-1 ring-neutral-900">✓ ADDED</span>
+          <span class="frame-label !text-[10px]">[2:3 POSTER]</span>
+        </span>
+        <span class="mt-2 block text-sm font-bold leading-snug">El Cartero del Mundo</span>
+        <span class="mt-0.5 block font-mono text-[11px] uppercase tracking-wide text-neutral-500">Adventure</span>
+      </a>
+      <a href="licensing.html#titles" class="slide group block w-[132px] shrink-0 snap-start text-left sm:w-[156px]" aria-label="Juego de Seducción, Thriller. Open the licensing catalog">
+        <span class="frame relative flex aspect-[2/3] overflow-hidden rounded-lg border-2 border-neutral-900 transition group-hover:-translate-y-0.5 group-hover:shadow-[4px_4px_0_0_#171717]">
+          <span class="absolute left-2 top-2 z-10 rounded bg-neutral-900 px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-white">NEW</span>
+          <span class="sel-chip absolute right-2 top-2 z-10 hidden rounded bg-white px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-neutral-900 ring-1 ring-neutral-900">✓ ADDED</span>
+          <span class="frame-label !text-[10px]">[2:3 POSTER]</span>
+        </span>
+        <span class="mt-2 block text-sm font-bold leading-snug">Juego de Seducción</span>
+        <span class="mt-0.5 block font-mono text-[11px] uppercase tracking-wide text-neutral-500">Thriller</span>
+      </a>
+      <a href="licensing.html#titles" class="slide group block w-[132px] shrink-0 snap-start text-left sm:w-[156px]" aria-label="Quédate Conmigo, Romance. Open the licensing catalog">
+        <span class="frame relative flex aspect-[2/3] overflow-hidden rounded-lg border-2 border-neutral-900 transition group-hover:-translate-y-0.5 group-hover:shadow-[4px_4px_0_0_#171717]">
+          <span class="absolute left-2 top-2 z-10 rounded bg-neutral-900 px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-white">NEW</span>
+          <span class="sel-chip absolute right-2 top-2 z-10 hidden rounded bg-white px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-neutral-900 ring-1 ring-neutral-900">✓ ADDED</span>
+          <span class="frame-label !text-[10px]">[2:3 POSTER]</span>
+        </span>
+        <span class="mt-2 block text-sm font-bold leading-snug">Quédate Conmigo</span>
+        <span class="mt-0.5 block font-mono text-[11px] uppercase tracking-wide text-neutral-500">Romance</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF BAR -->
+<section id="proof" class="border-b-2 border-neutral-900" aria-labelledby="h-proof">
+  <div class="mx-auto max-w-6xl px-4 py-12 md:py-16">
+    <span class="wf-tag">[SECTION 04 · AUDIENCE PROOF BAR]</span>
+    <h2 id="h-proof" class="mt-4 font-mono text-xs font-bold uppercase tracking-[0.2em]">On YouTube, Jul 7 to Dec 10, 2026</h2>
+    <div class="mt-6">
+    <dl class="grid grid-cols-2 gap-x-6 gap-y-8 border-t-2 border-neutral-900 pt-6 md:grid-cols-4" aria-label="YouTube Studio figures">
+      <div class="flex flex-col-reverse justify-end"><dt class="mt-1 text-sm text-neutral-600">views, all formats</dt><dd class="text-3xl font-black tracking-tight sm:text-4xl">2.87M</dd></div>
+      <div class="flex flex-col-reverse justify-end"><dt class="mt-1 text-sm text-neutral-600">watch hours</dt><dd class="text-3xl font-black tracking-tight sm:text-4xl">429.5K</dd></div>
+      <div class="flex flex-col-reverse justify-end"><dt class="mt-1 text-sm text-neutral-600">avg. view duration, 155-min cut</dt><dd class="text-3xl font-black tracking-tight sm:text-4xl">50.3 min</dd></div>
+      <div class="flex flex-col-reverse justify-end"><dt class="mt-1 text-sm text-neutral-600">RPM, 155-min cut</dt><dd class="text-3xl font-black tracking-tight sm:text-4xl">$15.92</dd></div>
+    </dl>
+    </div>
+    <div class="mt-6 flex flex-wrap items-center justify-between gap-3">
+      <p class="font-mono text-[11px] text-neutral-500">YouTube Studio data. Organic YouTube audience, not a guarantee on another platform.</p>
+      <a href="audience.html" class="font-semibold underline underline-offset-4">Inspect Full Audience Data →</a>
+    </div>
+    <div class="wf-note mt-6"><b>WIREFRAME NOTE</b>"$15.92 RPM" is labeled with its source (the 155-min cut) rather than "peak RPM": we only have RPM for a few releases, so "peak" cannot be proven.</div>
+
+  </div>
+</section>
+
+</main>
+
+<!-- ======================= SHARED FOOTER ======================= -->
+<footer class="bg-neutral-900 text-neutral-200" aria-label="Footer">
+  <div class="mx-auto max-w-6xl px-4 py-10">
+    <span class="wf-tag !bg-white !text-neutral-900">[SECTION 05 · SHARED FOOTER]</span>
+    <div class="mt-5 grid gap-8 md:grid-cols-[1.4fr_1fr_1fr]">
+      <div>
+        <p class="text-lg font-black tracking-[0.18em] text-white">MATIO&nbsp;STUDIOS</p>
+        <p class="mt-2 text-white">AI-native drama series studio</p>
+        <p class="mt-3 max-w-sm text-sm text-neutral-400">Matio Studios produces the series. They stream on matio.tv and play on YouTube at @Matio_tv.</p>
+        <p class="mt-3 text-sm">Licensing and production: <a href="#" data-wf-link class="underline underline-offset-4"><span class="ph" data-ph>[licensing@matiostudios.com]</span></a></p>
+      </div>
+      <nav aria-label="Studio pages, footer"><p class="font-mono text-xs uppercase text-neutral-400">Studio</p>
+        <ul class="mt-3 space-y-2 text-sm"><li><a class="underline underline-offset-4" href="index.html">Home</a></li><li><a class="underline underline-offset-4" href="licensing.html">Licensing</a></li><li><a class="underline underline-offset-4" href="production.html">Production</a></li><li><a class="underline underline-offset-4" href="audience.html">Audience Data</a></li></ul></nav>
+      <nav aria-label="Where to watch"><p class="font-mono text-xs uppercase text-neutral-400">Watch</p>
+        <ul class="mt-3 space-y-2 text-sm"><li><a class="underline underline-offset-4" href="https://matio.tv/" rel="noopener" target="_blank">matio.tv, the streaming platform ↗</a></li><li><a class="underline underline-offset-4" href="https://www.youtube.com/@Matio_tv" rel="noopener" target="_blank">YouTube @Matio_tv ↗</a></li></ul></nav>
+    </div>
+    <p class="mt-8 border-t border-neutral-700 pt-4 font-mono text-xs text-neutral-400">© 2026 <span class="ph" data-ph>[Legal entity name]</span>. Channel figures: YouTube Studio, Jul 7 to Dec 10, 2026.</p>
+  </div>
+</footer>
+
+<!-- ======================= WIREFRAME TOOLBAR ======================= -->
+<div id="wfBar" class="fixed bottom-3 right-3 z-[60] max-w-[calc(100vw-1.5rem)] border-2 border-neutral-900 bg-white font-mono text-xs shadow-[4px_4px_0_0_#171717]">
+  <div class="flex flex-wrap items-center gap-px">
+    <button id="tglNotes" type="button" class="px-3 py-2 hover:bg-neutral-100" aria-pressed="true">Notes: ON</button>
+    <button id="tglPh" type="button" class="border-l border-neutral-300 px-3 py-2 hover:bg-neutral-100" aria-pressed="true">Placeholders: ON</button>
+    <button id="tglList" type="button" class="border-l border-neutral-300 bg-neutral-900 px-3 py-2 text-white" aria-expanded="false" aria-controls="phPanel">Set before launch: <span id="phCount">0</span></button>
+  </div>
+  <div id="phPanel" class="hidden max-h-[50vh] w-[min(26rem,calc(100vw-2rem))] overflow-auto border-t-2 border-neutral-900 p-3">
+    <p class="mb-1 text-[11px] font-bold uppercase text-neutral-900">3 items to set before going live</p>
+    <p class="mb-2 text-[11px] text-neutral-500">The same 3 items on all four pages. Everything else is final copy. Click an item to jump to it.</p>
+    <ul id="phList" class="space-y-1"></ul>
+  </div>
+</div>
+<div id="toast" class="pointer-events-none fixed left-1/2 top-16 z-[70] hidden -translate-x-1/2 border-2 border-neutral-900 bg-white px-3 py-2 font-mono text-xs shadow-[4px_4px_0_0_#171717]" role="status"></div>
+
+<script>
+(function () {
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+
+  // Mobile menu
+  var menuBtn = $('#menuBtn'), mnav = $('#mobileNav');
+  if (menuBtn && mnav) {
+    menuBtn.addEventListener('click', function () {
+      var open = mnav.classList.toggle('hidden') === false;
+      menuBtn.setAttribute('aria-expanded', String(open));
+    });
+    $$('#mobileNav a').forEach(function (a) { a.addEventListener('click', function () { mnav.classList.add('hidden'); menuBtn.setAttribute('aria-expanded', 'false'); }); });
+  }
+
+  // Toast + wireframe-only links
+  var toast = $('#toast'), tt;
+  function say(msg) { toast.textContent = msg; toast.classList.remove('hidden'); clearTimeout(tt); tt = setTimeout(function () { toast.classList.add('hidden'); }, 2200); }
+  $$('a[data-wf-link]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); say('Wireframe: add the real email'); }); });
+
+  // Toolbar toggles
+  var notesBtn = $('#tglNotes'), phBtn = $('#tglPh'), listBtn = $('#tglList'), panel = $('#phPanel');
+  notesBtn.addEventListener('click', function () {
+    var off = document.body.classList.toggle('no-notes');
+    notesBtn.textContent = 'Notes: ' + (off ? 'OFF' : 'ON'); notesBtn.setAttribute('aria-pressed', String(!off));
+  });
+  phBtn.addEventListener('click', function () {
+    var off = document.body.classList.toggle('no-ph');
+    phBtn.textContent = 'Placeholders: ' + (off ? 'OFF' : 'ON'); phBtn.setAttribute('aria-pressed', String(!off));
+  });
+  listBtn.addEventListener('click', function () {
+    var open = panel.classList.toggle('hidden') === false; listBtn.setAttribute('aria-expanded', String(open));
+  });
+
+  // Placeholder inventory: [studio-domain] lives in <head>, the rest are highlighted in the page
+  var phs = $$('[data-ph]'), map = {};
+  phs.forEach(function (el) { var k = el.textContent.trim(); (map[k] = map[k] || []).push(el); });
+  $('#phCount').textContent = String(Object.keys(map).length + 1);
+  var list = $('#phList');
+  (function () { var li = document.createElement('li'); li.className = 'border border-neutral-300 px-2 py-1 text-neutral-700'; li.innerHTML = '<span class="font-bold">[studio-domain]</span> <span class="text-neutral-500">canonical, OG and JSON-LD URLs in the page head</span>'; list.appendChild(li); })();
+  Object.keys(map).sort().forEach(function (k) {
+    var li = document.createElement('li'), b = document.createElement('button');
+    b.type = 'button'; b.className = 'flex w-full justify-between gap-3 border border-neutral-300 px-2 py-1 text-left hover:bg-amber-50';
+    b.innerHTML = '<span></span><span class="text-neutral-500"></span>';
+    b.children[0].textContent = k; b.children[1].textContent = 'x' + map[k].length;
+    b.addEventListener('click', function () { map[k][0].scrollIntoView({ behavior: 'smooth', block: 'center' }); map[k].forEach(function (e) { e.style.outlineWidth = '3px'; setTimeout(function () { e.style.outlineWidth = ''; }, 1400); }); });
+    li.appendChild(b); list.appendChild(li);
+  });
+
+  // FAQ expand all
+  var faqBtn = $('#faqToggle'), faqs = $$('details.faq');
+  if (faqBtn) faqBtn.addEventListener('click', function () {
+    var anyClosed = faqs.some(function (d) { return !d.open; });
+    faqs.forEach(function (d) { d.open = anyClosed; });
+    faqBtn.textContent = anyClosed ? 'Collapse all' : 'Expand all';
+  });
+
+  // Tabs (any [data-tabs] group)
+  $$('[data-tabs]').forEach(function (group) {
+    var tabs = $$('[role=tab]', group);
+    function show(t) {
+      tabs.forEach(function (x) {
+        var on = x === t; x.setAttribute('aria-selected', String(on)); x.tabIndex = on ? 0 : -1;
+        document.getElementById(x.getAttribute('aria-controls')).classList.toggle('hidden', !on);
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { show(t); });
+      t.addEventListener('keydown', function (e) {
+        var n = null;
+        if (e.key === 'ArrowRight') n = tabs[(i + 1) % tabs.length];
+        if (e.key === 'ArrowLeft') n = tabs[(i + tabs.length - 1) % tabs.length];
+        if (n) { e.preventDefault(); show(n); n.focus(); }
+      });
+    });
+    if (tabs.length) show(tabs[0]);
+  });
+
+  // Sliders with prev/next arrows
+  $$('[data-slider]').forEach(function (sl) {
+    var box = sl.closest('section'), prev = $('[data-prev]', box), next = $('[data-next]', box);
+    function arrows() { prev.disabled = sl.scrollLeft <= 2; next.disabled = sl.scrollLeft + sl.clientWidth >= sl.scrollWidth - 2; }
+    function step(dir) { sl.scrollBy({ left: dir * Math.max(sl.clientWidth * 0.8, 180), behavior: 'smooth' }); }
+    prev.addEventListener('click', function () { step(-1); });
+    next.addEventListener('click', function () { step(1); });
+    sl.addEventListener('scroll', arrows, { passive: true });
+    sl.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+    });
+    window.addEventListener('resize', arrows); arrows();
+  });
+
+  // Forms: validate only, nothing is sent
+  $$('form[data-wf-form]').forEach(function (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var req = $$('[required]', form), done = $('[data-done]', form);
+      req.forEach(function (f) { f.style.background = ''; });
+      var bad = req.filter(function (f) { return !f.value.trim() || (f.type === 'email' && !/^\S+@\S+\.\S+$/.test(f.value)); });
+      bad.forEach(function (f) { f.style.background = '#fef2f2'; });
+      if (bad.length) { bad[0].focus(); done.classList.add('hidden'); return; }
+      done.classList.remove('hidden');
+    });
+  });
+
+  // Licensing: slider posters, catalog buttons and form checkboxes share one selection
+  var form = $('#inqForm');
+  if (form && $('input[name=titles]', form)) {
+    var ALIAS = { 'two blades: the heather oath': 'the heather oath: two blades' };
+    var key = function (t) { t = t.toLowerCase().trim(); if (ALIAS[t]) t = ALIAS[t]; return t.replace(/^the /, ''); };
+    var checks = $$('input[name=titles]', form), slides = $$('.slide[data-slide-title]');
+    var refresh = function () {
+      var names = [];
+      checks.forEach(function (c) { if (c.checked) names.push(c.value); });
+      slides.forEach(function (s) {
+        var on = checks.some(function (c) { return c.checked && key(c.value) === key(s.getAttribute('data-slide-title')); });
+        s.setAttribute('aria-pressed', String(on));
+      });
+      var out = $('#sliderSel'); if (out) out.textContent = 'Selected for screener: ' + (names.length ? names.join(', ') : 'none');
+    };
+    var pick = function (title, forceOn) {
+      var hit = null;
+      checks.forEach(function (c) { if (key(c.value) === key(title)) hit = c; });
+      if (!hit) return null;
+      hit.checked = forceOn === undefined ? !hit.checked : forceOn;
+      refresh(); return hit;
+    };
+    checks.forEach(function (c) { c.addEventListener('change', refresh); });
+    slides.forEach(function (s) {
+      s.addEventListener('click', function () {
+        var t = s.getAttribute('data-slide-title'), hit = pick(t);
+        if (hit) say(hit.checked ? 'Added to screener request: ' + t : 'Removed: ' + t);
+      });
+    });
+    $$('[data-add-title]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var t = b.getAttribute('data-add-title'); pick(t, true);
+        document.getElementById('inquiry').scrollIntoView({ behavior: 'smooth' });
+        say('Added to screener request: ' + t);
+        setTimeout(function () { $('#f-company').focus({ preventScroll: true }); }, 500);
+      });
+    });
+    refresh();
+  }
+
+  // Scroll spy for in-page section links (if any)
+  var links = $$('[data-spy] a[href^="#"]');
+  if (links.length && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) links.forEach(function (a) { a.classList.toggle('font-bold', a.getAttribute('href') === '#' + en.target.id); });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    links.forEach(function (a) { var t = document.getElementById(a.getAttribute('href').slice(1)); if (t) io.observe(t); });
+  }
+})();
+</script>
+</body>
+</html>
