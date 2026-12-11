@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Drama Series for Licensing &amp; Turnkey Production | Matio Studios</title>
-<meta name="description" content="Ready-to-license horizontal drama series, 10–30 episodes × 15–20 min. Format, pricing from $[X] per minute, timelines, rights and deliverables.">
+<title>Drama Series for Licensing & Turnkey Production | Matio Studios</title>
+<meta name="description" content="Ready-to-license horizontal drama series, 10–30 episodes × 15–20 min. Format, pricing (~$300-$400 per finished minute), timelines, rights and deliverables.">
 <!-- WIREFRAME ONLY: remove the robots tag below at launch -->
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://[studio-domain]/licensing">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Matio Studios">
-<meta property="og:title" content="Drama Series for Licensing &amp; Turnkey Production | Matio Studios">
-<meta property="og:description" content="Ready-to-license horizontal drama series, 10–30 episodes × 15–20 min. Format, pricing from $[X] per minute, timelines, rights and deliverables.">
+<meta property="og:title" content="Drama Series for Licensing & Turnkey Production | Matio Studios">
+<meta property="og:description" content="Ready-to-license horizontal drama series, 10–30 episodes × 15–20 min. Format, pricing (~$300-$400 per finished minute), timelines, rights and deliverables.">
 <meta property="og:url" content="https://[studio-domain]/licensing">
 <meta property="og:image" content="https://[studio-domain]/img/licensing-og-1200x630.jpg">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Drama Series for Licensing &amp; Turnkey Production | Matio Studios">
+<meta name="twitter:title" content="Drama Series for Licensing & Turnkey Production | Matio Studios">
 <meta name="twitter:description" content="Ready-to-license horizontal drama series, 10–30 episodes × 15–20 min. Pricing, timelines, rights and deliverables.">
 <meta name="twitter:image" content="https://[studio-domain]/img/licensing-og-1200x630.jpg">
 
@@ -130,10 +130,11 @@
     "priceCurrency": "USD",
     "priceSpecification": {
       "@type": "UnitPriceSpecification",
-      "price": "[X]",
+      "minPrice": 300,
+      "maxPrice": 400,
       "priceCurrency": "USD",
       "unitText": "per finished minute",
-      "description": "Starting price per finished minute of final master"
+      "description": "Approximate price range per finished minute of final master"
     },
     "eligibleRegion": [
       "US",
@@ -265,7 +266,7 @@
       "name": "What is the cost per finished minute?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Turnkey production starts from $[X] per finished minute of final master. A 10-episode series of 15 minutes is 150 finished minutes. The final quote depends on episode count, genre complexity, live-action elements, rights and delivery spec. Catalog licenses are priced per title, territory, media and term."
+        "text": "Turnkey production costs ~$300-$400 per finished minute of final master. A 10-episode season of 15-20 minute episodes is 150-200 finished minutes, so about $45,000-$80,000 (illustrative estimate, not a quote). The final quote depends on episode count, genre complexity, live-action elements, rights and delivery spec. Catalog licenses are priced per title, territory, media and term."
       }
     },
     {
@@ -355,6 +356,10 @@
   body.no-notes .wf-tag, body.no-notes .wf-note { display:none; }
   .nav-link[aria-current="true"] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
   [role="tab"][aria-selected="true"] { background:#171717; color:#fff; }
+  .slider { scrollbar-width: thin; scrollbar-color:#171717 #e5e5e5; }
+  .slider::-webkit-scrollbar { height:6px; } .slider::-webkit-scrollbar-track { background:#e5e5e5; } .slider::-webkit-scrollbar-thumb { background:#171717; }
+  .slide[aria-pressed="true"] .sel-chip { display:block; }
+  .slide[aria-pressed="true"] .frame { outline:3px solid #171717; outline-offset:2px; }
   .sk-bar { background: repeating-linear-gradient(135deg,#e5e5e5 0 6px,#f5f5f5 6px 12px); }
 </style>
 </head>
@@ -398,52 +403,134 @@
 
 <!-- ======================= 02 HERO ======================= -->
 <section id="hero" class="border-b-2 border-neutral-900 bg-neutral-50" aria-labelledby="h1">
-  <div class="mx-auto max-w-6xl px-4 py-10 md:py-16">
+  <div class="mx-auto max-w-6xl px-4 py-14 md:py-20">
     <span class="wf-tag">[SECTION 01 · HERO]</span>
-    <div class="mt-5 grid gap-10 lg:grid-cols-[1.15fr_1fr] lg:items-center">
-      <div>
-        <p class="font-mono text-xs uppercase tracking-wider text-neutral-600">Matio Studios · AI-native drama series studio</p>
-        <h1 id="h1" class="mt-3 text-4xl font-black leading-[1.05] tracking-tight sm:text-5xl lg:text-[3.4rem]">Drama series for licensing and turnkey production</h1>
-        <p class="mt-5 max-w-2xl text-lg leading-relaxed text-neutral-800">Matio Studios is an AI-native drama series studio. We produce horizontal, English-language drama series: 10 to 30 episodes, 15 to 20 minutes each, with retention mechanics built into the script. License a finished series from our catalog, or commission one produced to your platform's format spec.</p>
-        <div class="mt-7 flex flex-col gap-3 sm:flex-row">
-          <a href="#inquiry" data-prefill="license" class="btn-primary">Request Catalog &amp; Screeners</a>
-          <a href="#inquiry" data-prefill="production" class="btn-secondary">Request Turnkey Quote</a>
-        </div>
-        <p class="mt-3 text-sm text-neutral-600">We reply within <span class="ph" data-ph>[X] business days</span>. Screeners go out as <span class="ph" data-ph>[private links: confirm]</span>.</p>
-      </div>
-      <div class="space-y-4">
-        <div class="frame aspect-video border-2 border-neutral-900">
-          <span class="frame-label">▶ [16:9 VIDEO / FRAME PLACEHOLDER · 60–90 s showreel of the four series]</span>
-        </div>
-        <div class="border-2 border-neutral-900 bg-white p-4">
-          <p class="font-mono text-[11px] uppercase tracking-wider text-neutral-500">At a glance</p>
-          <ul class="mt-2 space-y-1.5 text-sm leading-snug">
-            <li><b>Format:</b> 10–30 episodes, 15–20 min each, 16:9 (9:16 on request), English</li>
-            <li><b>Two ways to buy:</b> license a finished series, or commission a new one</li>
-            <li><b>Pilot:</b> 2 weeks from an approved brief, then about 5 finished minutes a week</li>
-            <li><b>Price:</b> from <span class="ph" data-ph>$[X]</span> per finished minute</li>
-          </ul>
-        </div>
+    <div class="mt-8 max-w-3xl">
+      <p class="font-mono text-xs uppercase tracking-wider text-neutral-600">Matio Studios · AI-native drama series studio</p>
+      <h1 id="h1" class="mt-4 text-4xl font-black leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">Drama series for licensing and turnkey production</h1>
+      <p class="mt-6 text-lg leading-relaxed text-neutral-800 md:text-xl">We produce horizontal, English-language drama series: 10 to 30 episodes, 15 to 20 minutes each, with retention mechanics built into the script. License a finished series from our catalog, or commission one produced to your platform's format spec for ~$300-$400 per finished minute.</p>
+      <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+        <a href="#inquiry" data-prefill="license" class="btn-primary">Request Catalog & Screeners</a>
+        <a href="#inquiry" data-prefill="production" class="btn-secondary">Request Turnkey Quote</a>
       </div>
     </div>
 
-    <!-- proof strip -->
-    <dl class="mt-10 grid grid-cols-2 border-2 border-neutral-900 bg-white md:grid-cols-4" aria-label="Channel results">
-      <div class="flex flex-col-reverse justify-end border-b-2 border-r-2 border-neutral-900 p-4 md:border-b-0"><dt class="mt-1 text-sm text-neutral-700">YouTube subscribers</dt><dd class="text-3xl font-black sm:text-4xl">22.9K</dd></div>
-      <div class="flex flex-col-reverse justify-end border-b-2 border-neutral-900 p-4 md:border-b-0 md:border-r-2"><dt class="mt-1 text-sm text-neutral-700">total views (2,490,804)</dt><dd class="text-3xl font-black sm:text-4xl">2.49M+</dd></div>
-      <div class="flex flex-col-reverse justify-end border-r-2 border-neutral-900 p-4"><dt class="mt-1 text-sm text-neutral-700">published videos</dt><dd class="text-3xl font-black sm:text-4xl">102</dd></div>
-      <div class="flex flex-col-reverse justify-end p-4"><dt class="mt-1 text-sm text-neutral-700">average retention per episode</dt><dd class="text-3xl font-black sm:text-4xl"><span class="ph" data-ph>[X]%</span></dd></div>
+    <dl class="mt-14 grid grid-cols-2 gap-x-6 gap-y-8 border-t-2 border-neutral-900 pt-6 md:grid-cols-4" aria-label="Channel results">
+      <div class="flex flex-col-reverse"><dt class="mt-1 text-sm text-neutral-600">YouTube subscribers</dt><dd class="text-4xl font-black tracking-tight">22.9K</dd></div>
+      <div class="flex flex-col-reverse"><dt class="mt-1 text-sm text-neutral-600">total views (2,490,804)</dt><dd class="text-4xl font-black tracking-tight">2.49M+</dd></div>
+      <div class="flex flex-col-reverse"><dt class="mt-1 text-sm text-neutral-600">published videos</dt><dd class="text-4xl font-black tracking-tight">102</dd></div>
+      <div class="flex flex-col-reverse"><dt class="mt-1 text-sm text-neutral-600">average retention per episode</dt><dd class="text-4xl font-black tracking-tight"><span class="ph" data-ph>[X]%</span></dd></div>
     </dl>
-    <p class="mt-2 font-mono text-[11px] text-neutral-500">Source: <a class="underline" href="https://www.youtube.com/@Matio_tv" rel="noopener" target="_blank">youtube.com/@Matio_tv</a>, public channel data as of Dec 8, 2026. Retention: YouTube Studio, <span class="ph" data-ph>[period]</span>.</p>
+    <p class="mt-4 font-mono text-[11px] text-neutral-500">Source: <a class="underline" href="https://www.youtube.com/@Matio_tv" rel="noopener" target="_blank">youtube.com/@Matio_tv</a>, public channel data as of Dec 8, 2026. Retention: YouTube Studio, <span class="ph" data-ph>[period]</span>.</p>
 
-    <div class="wf-note mt-6"><b>WIREFRAME NOTE</b>Hero follows the playbook lead sentence word for word (it is the text AI answers quote). The H1 carries the main query "drama series for licensing". Replace the frame with a real showreel. The retention figure needs a YouTube Studio export: choose one definition (average percentage viewed) and keep it identical on LinkedIn, in the press release and here.</div>
+    <div class="wf-note mt-8 max-w-3xl"><b>WIREFRAME NOTE</b>Hero is one column: eyebrow, H1, one paragraph, two CTAs, four numbers. The video frame, the "At a glance" box and the reply-time line were removed. The paragraph keeps the playbook lead (the sentence AI answers quote) and now carries the price. The retention number needs a YouTube Studio export with one fixed definition.</div>
+  </div>
+</section>
+
+<!-- ======================= 02b TITLE SLIDER ======================= -->
+<section id="titles" class="border-b-2 border-neutral-900 bg-white" aria-labelledby="h-titles">
+  <div class="mx-auto max-w-6xl px-4 py-10 md:py-12">
+    <span class="wf-tag">[SECTION 02 · TITLE SLIDER]</span>
+    <div class="mt-5 flex items-end justify-between gap-4">
+      <div>
+        <h2 id="h-titles" class="font-mono text-xs font-bold uppercase tracking-[0.2em] text-neutral-900">Catalog preview · selected titles from matio.tv</h2>
+        <p class="mt-2 text-sm text-neutral-600">Tap a poster to add the title to your screener request.</p>
+      </div>
+      <div class="flex shrink-0 items-center gap-2">
+        <a class="mr-2 hidden text-sm underline underline-offset-4 sm:inline" href="https://matio.tv/" rel="noopener" target="_blank">All titles on matio.tv ↗</a>
+        <button type="button" id="sliderPrev" class="h-10 w-10 border-2 border-neutral-900 bg-white font-mono text-lg leading-none hover:bg-neutral-900 hover:text-white disabled:cursor-not-allowed disabled:border-neutral-300 disabled:text-neutral-300 disabled:hover:bg-white disabled:hover:text-neutral-300" aria-label="Previous titles">←</button>
+        <button type="button" id="sliderNext" class="h-10 w-10 border-2 border-neutral-900 bg-white font-mono text-lg leading-none hover:bg-neutral-900 hover:text-white disabled:cursor-not-allowed disabled:border-neutral-300 disabled:text-neutral-300 disabled:hover:bg-white disabled:hover:text-neutral-300" aria-label="Next titles">→</button>
+      </div>
+    </div>
+
+    <div id="slider" class="slider mt-5 flex snap-x gap-4 overflow-x-auto scroll-smooth pb-4" role="region" aria-label="Titles from matio.tv" tabindex="0">
+      <button type="button" data-slide-title="The Prophecy" class="slide group w-[148px] shrink-0 snap-start text-left sm:w-[172px]" aria-pressed="false" aria-label="The Prophecy, Epic Fantasy. Add to screener request">
+        <span class="frame relative flex aspect-[2/3] overflow-hidden rounded-lg border-2 border-neutral-900 transition group-hover:-translate-y-0.5 group-hover:shadow-[4px_4px_0_0_#171717] group-aria-pressed:border-4">
+          <span class="absolute left-2 top-2 z-10 rounded bg-neutral-900 px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-white">NEW</span>
+          <span class="sel-chip absolute right-2 top-2 z-10 hidden rounded bg-white px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-neutral-900 ring-1 ring-neutral-900">✓ ADDED</span>
+          <span class="frame-label !text-[10px]">[2:3 POSTER]</span>
+        </span>
+        <span class="mt-2 block text-sm font-bold leading-snug">The Prophecy</span>
+        <span class="mt-0.5 block font-mono text-[11px] uppercase tracking-wide text-neutral-500">Epic Fantasy</span>
+      </button>
+      <button type="button" data-slide-title="Fallen" class="slide group w-[148px] shrink-0 snap-start text-left sm:w-[172px]" aria-pressed="false" aria-label="Fallen, Dark Romance. Add to screener request">
+        <span class="frame relative flex aspect-[2/3] overflow-hidden rounded-lg border-2 border-neutral-900 transition group-hover:-translate-y-0.5 group-hover:shadow-[4px_4px_0_0_#171717] group-aria-pressed:border-4">
+          <span class="absolute left-2 top-2 z-10 rounded bg-neutral-900 px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-white">NEW</span>
+          <span class="sel-chip absolute right-2 top-2 z-10 hidden rounded bg-white px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-neutral-900 ring-1 ring-neutral-900">✓ ADDED</span>
+          <span class="frame-label !text-[10px]">[2:3 POSTER]</span>
+        </span>
+        <span class="mt-2 block text-sm font-bold leading-snug">Fallen</span>
+        <span class="mt-0.5 block font-mono text-[11px] uppercase tracking-wide text-neutral-500">Dark Romance</span>
+      </button>
+      <button type="button" data-slide-title="Second Hand" class="slide group w-[148px] shrink-0 snap-start text-left sm:w-[172px]" aria-pressed="false" aria-label="Second Hand, Sci-Fi. Add to screener request">
+        <span class="frame relative flex aspect-[2/3] overflow-hidden rounded-lg border-2 border-neutral-900 transition group-hover:-translate-y-0.5 group-hover:shadow-[4px_4px_0_0_#171717] group-aria-pressed:border-4">
+          <span class="absolute left-2 top-2 z-10 rounded bg-neutral-900 px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-white">NEW</span>
+          <span class="sel-chip absolute right-2 top-2 z-10 hidden rounded bg-white px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-neutral-900 ring-1 ring-neutral-900">✓ ADDED</span>
+          <span class="frame-label !text-[10px]">[2:3 POSTER]</span>
+        </span>
+        <span class="mt-2 block text-sm font-bold leading-snug">Second Hand</span>
+        <span class="mt-0.5 block font-mono text-[11px] uppercase tracking-wide text-neutral-500">Sci-Fi</span>
+      </button>
+      <button type="button" data-slide-title="The Scarlet Oath" class="slide group w-[148px] shrink-0 snap-start text-left sm:w-[172px]" aria-pressed="false" aria-label="The Scarlet Oath, Dark Romance. Add to screener request">
+        <span class="frame relative flex aspect-[2/3] overflow-hidden rounded-lg border-2 border-neutral-900 transition group-hover:-translate-y-0.5 group-hover:shadow-[4px_4px_0_0_#171717] group-aria-pressed:border-4">
+          <span class="absolute left-2 top-2 z-10 rounded bg-neutral-900 px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-white">NEW</span>
+          <span class="sel-chip absolute right-2 top-2 z-10 hidden rounded bg-white px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-neutral-900 ring-1 ring-neutral-900">✓ ADDED</span>
+          <span class="frame-label !text-[10px]">[2:3 POSTER]</span>
+        </span>
+        <span class="mt-2 block text-sm font-bold leading-snug">The Scarlet Oath</span>
+        <span class="mt-0.5 block font-mono text-[11px] uppercase tracking-wide text-neutral-500">Dark Romance</span>
+      </button>
+      <button type="button" data-slide-title="Morelli" class="slide group w-[148px] shrink-0 snap-start text-left sm:w-[172px]" aria-pressed="false" aria-label="Morelli, Drama. Add to screener request">
+        <span class="frame relative flex aspect-[2/3] overflow-hidden rounded-lg border-2 border-neutral-900 transition group-hover:-translate-y-0.5 group-hover:shadow-[4px_4px_0_0_#171717] group-aria-pressed:border-4">
+          <span class="absolute left-2 top-2 z-10 rounded bg-neutral-900 px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-white">NEW</span>
+          <span class="sel-chip absolute right-2 top-2 z-10 hidden rounded bg-white px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-neutral-900 ring-1 ring-neutral-900">✓ ADDED</span>
+          <span class="frame-label !text-[10px]">[2:3 POSTER]</span>
+        </span>
+        <span class="mt-2 block text-sm font-bold leading-snug">Morelli</span>
+        <span class="mt-0.5 block font-mono text-[11px] uppercase tracking-wide text-neutral-500">Drama</span>
+      </button>
+      <button type="button" data-slide-title="El Cartero del Mundo" class="slide group w-[148px] shrink-0 snap-start text-left sm:w-[172px]" aria-pressed="false" aria-label="El Cartero del Mundo, Adventure. Add to screener request">
+        <span class="frame relative flex aspect-[2/3] overflow-hidden rounded-lg border-2 border-neutral-900 transition group-hover:-translate-y-0.5 group-hover:shadow-[4px_4px_0_0_#171717] group-aria-pressed:border-4">
+          <span class="absolute left-2 top-2 z-10 rounded bg-neutral-900 px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-white">NEW</span>
+          <span class="sel-chip absolute right-2 top-2 z-10 hidden rounded bg-white px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-neutral-900 ring-1 ring-neutral-900">✓ ADDED</span>
+          <span class="frame-label !text-[10px]">[2:3 POSTER]</span>
+        </span>
+        <span class="mt-2 block text-sm font-bold leading-snug">El Cartero del Mundo</span>
+        <span class="mt-0.5 block font-mono text-[11px] uppercase tracking-wide text-neutral-500">Adventure</span>
+      </button>
+      <button type="button" data-slide-title="Juego de Seducción" class="slide group w-[148px] shrink-0 snap-start text-left sm:w-[172px]" aria-pressed="false" aria-label="Juego de Seducción, Thriller. Add to screener request">
+        <span class="frame relative flex aspect-[2/3] overflow-hidden rounded-lg border-2 border-neutral-900 transition group-hover:-translate-y-0.5 group-hover:shadow-[4px_4px_0_0_#171717] group-aria-pressed:border-4">
+          <span class="absolute left-2 top-2 z-10 rounded bg-neutral-900 px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-white">NEW</span>
+          <span class="sel-chip absolute right-2 top-2 z-10 hidden rounded bg-white px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-neutral-900 ring-1 ring-neutral-900">✓ ADDED</span>
+          <span class="frame-label !text-[10px]">[2:3 POSTER]</span>
+        </span>
+        <span class="mt-2 block text-sm font-bold leading-snug">Juego de Seducción</span>
+        <span class="mt-0.5 block font-mono text-[11px] uppercase tracking-wide text-neutral-500">Thriller</span>
+      </button>
+      <button type="button" data-slide-title="Quédate Conmigo" class="slide group w-[148px] shrink-0 snap-start text-left sm:w-[172px]" aria-pressed="false" aria-label="Quédate Conmigo, Romance. Add to screener request">
+        <span class="frame relative flex aspect-[2/3] overflow-hidden rounded-lg border-2 border-neutral-900 transition group-hover:-translate-y-0.5 group-hover:shadow-[4px_4px_0_0_#171717] group-aria-pressed:border-4">
+          <span class="absolute left-2 top-2 z-10 rounded bg-neutral-900 px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-white">NEW</span>
+          <span class="sel-chip absolute right-2 top-2 z-10 hidden rounded bg-white px-1.5 py-1 font-mono text-[10px] font-bold leading-none text-neutral-900 ring-1 ring-neutral-900">✓ ADDED</span>
+          <span class="frame-label !text-[10px]">[2:3 POSTER]</span>
+        </span>
+        <span class="mt-2 block text-sm font-bold leading-snug">Quédate Conmigo</span>
+        <span class="mt-0.5 block font-mono text-[11px] uppercase tracking-wide text-neutral-500">Romance</span>
+      </button>
+    </div>
+
+    <div class="mt-2 flex flex-wrap items-center justify-between gap-3 border-t border-dashed border-neutral-400 pt-4 text-sm">
+      <p class="font-mono text-xs text-neutral-700" id="sliderSel" aria-live="polite">Selected for screener: none</p>
+      <a href="#inquiry" class="underline underline-offset-4" data-prefill="license">Go to request form</a>
+    </div>
+
+    <div class="wf-note mt-6"><b>WIREFRAME NOTE</b>This row is a fast browse of the wider matio.tv slate (8 titles listed there on Dec 11, 2026, same order). The detailed Catalog section below stays the place for rights and specs. Poster frames are wireframes on purpose: real posters exist on matio.tv, but hotlinking can break. Open items: (1) matio.tv lists "Fallen", this page's catalog says "The Fallen"; (2) the prequel is "The Heather Oath: Two Blades" on matio.tv and "Two Blades: The Heather Oath" in the catalog below; (3) "Three Flowers" is not on matio.tv; (4) five of the eight titles show 1 episode there, and four titles carry Spanish names while the page says "English-language": decide what you sell as a full 10-30 episode series.</div>
   </div>
 </section>
 
 <!-- ======================= 03 PROOF ======================= -->
 <section id="proof" class="border-b-2 border-neutral-900" aria-labelledby="h-proof">
   <div class="mx-auto max-w-6xl px-4 py-12 md:py-16">
-    <span class="wf-tag">[SECTION 02 · PROOF &amp; TRACK RECORD]</span>
+    <span class="wf-tag">[SECTION 03 · PROOF & TRACK RECORD]</span>
     <h2 id="h-proof" class="mt-4 max-w-3xl text-3xl font-black tracking-tight sm:text-4xl">Our series already run on a monetized YouTube channel</h2>
     <p class="mt-4 max-w-3xl text-lg leading-relaxed text-neutral-800">Matio publishes its series at <a class="font-semibold underline underline-offset-4" href="https://www.youtube.com/@Matio_tv" rel="noopener" target="_blank">@Matio_tv</a>. The channel earns YouTube ad revenue, so every episode has a retention curve and a revenue figure behind it. You can open the channel and watch the episodes before you write to us.</p>
 
@@ -494,7 +581,7 @@
 <!-- ======================= 04 TRACKS ======================= -->
 <section id="tracks" class="border-b-2 border-neutral-900 bg-neutral-50" aria-labelledby="h-tracks">
   <div class="mx-auto max-w-6xl px-4 py-12 md:py-16">
-    <span class="wf-tag">[SECTION 03 · TWO ACQUISITION TRACKS]</span>
+    <span class="wf-tag">[SECTION 04 · TWO ACQUISITION TRACKS]</span>
     <h2 id="h-tracks" class="mt-4 max-w-3xl text-3xl font-black tracking-tight sm:text-4xl">Two ways to work with us</h2>
     <p class="mt-4 max-w-3xl text-lg leading-relaxed text-neutral-800">Choose Track A if you need finished episodes for your schedule soon. Choose Track B if your slate needs a series built to your brief. You can combine them: license a title now and commission the next one.</p>
 
@@ -534,11 +621,11 @@
       <div class="grid md:grid-cols-[170px_1fr_1fr] border-b border-neutral-300">
         <div class="bg-neutral-100 p-3 font-mono text-xs uppercase text-neutral-600 md:p-4">Price basis</div>
         <div class="p-4 md:border-l-2 md:border-neutral-900"><p class="font-mono text-[11px] text-neutral-500 md:hidden">TRACK A</p>Per title, territory, media and term.</div>
-        <div class="border-t border-neutral-200 p-4 md:border-l-2 md:border-t-0 md:border-neutral-900"><p class="font-mono text-[11px] text-neutral-500 md:hidden">TRACK B</p>From <span class="ph" data-ph>$[X]</span> per finished minute.</div>
+        <div class="border-t border-neutral-200 p-4 md:border-l-2 md:border-t-0 md:border-neutral-900"><p class="font-mono text-[11px] text-neutral-500 md:hidden">TRACK B</p>~$300-$400 per finished minute.</div>
       </div>
       <div class="grid md:grid-cols-[170px_1fr_1fr]">
         <div class="bg-neutral-100 p-3 font-mono text-xs uppercase text-neutral-600 md:p-4">Start with</div>
-        <div class="p-4 md:border-l-2 md:border-neutral-900"><a href="#inquiry" data-prefill="license" class="btn-primary w-full sm:w-auto">Request Catalog &amp; Screeners</a></div>
+        <div class="p-4 md:border-l-2 md:border-neutral-900"><a href="#inquiry" data-prefill="license" class="btn-primary w-full sm:w-auto">Request Catalog & Screeners</a></div>
         <div class="border-t border-neutral-200 p-4 md:border-l-2 md:border-t-0 md:border-neutral-900"><a href="#inquiry" data-prefill="production" class="btn-secondary w-full sm:w-auto">Request Turnkey Quote</a></div>
       </div>
     </div>
@@ -550,7 +637,7 @@
 <!-- ======================= 05 CATALOG ======================= -->
 <section id="catalog" class="border-b-2 border-neutral-900" aria-labelledby="h-catalog">
   <div class="mx-auto max-w-6xl px-4 py-12 md:py-16">
-    <span class="wf-tag">[SECTION 04 · READY-TO-LICENSE CATALOG]</span>
+    <span class="wf-tag">[SECTION 05 · READY-TO-LICENSE CATALOG]</span>
     <h2 id="h-catalog" class="mt-4 max-w-3xl text-3xl font-black tracking-tight sm:text-4xl">Catalog: four series you can license now</h2>
     <p class="mt-4 max-w-3xl text-lg leading-relaxed text-neutral-800">All four are horizontal, English-language and 15–20 minutes per episode. Each plays on <a class="underline underline-offset-4" href="https://www.youtube.com/@Matio_tv" rel="noopener" target="_blank">@Matio_tv</a>, so you can watch before you ask for screeners.</p>
     <div class="mt-8 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
@@ -674,7 +761,7 @@
 <!-- ======================= 06 SPECS ======================= -->
 <section id="specs" class="border-b-2 border-neutral-900 bg-neutral-50" aria-labelledby="h-specs">
   <div class="mx-auto max-w-6xl px-4 py-12 md:py-16">
-    <span class="wf-tag">[SECTION 05 · FORMAT &amp; TECHNICAL SPECS]</span>
+    <span class="wf-tag">[SECTION 06 · FORMAT & TECHNICAL SPECS]</span>
     <h2 id="h-specs" class="mt-4 max-w-3xl text-3xl font-black tracking-tight sm:text-4xl">Format and delivery specs</h2>
     <p class="mt-4 max-w-3xl text-lg leading-relaxed text-neutral-800">Every series is delivered in this format. If your platform needs another, tell us in the inquiry form and we will quote the change.</p>
 
@@ -694,7 +781,7 @@
         <h3 class="border-b-2 border-neutral-900 bg-neutral-100 px-4 py-3 font-mono text-sm font-bold uppercase">Deliverables</h3>
         <dl class="divide-y divide-neutral-300 text-sm sm:text-base">
           <div class="grid grid-cols-[130px_1fr] gap-3 p-4 sm:grid-cols-[170px_1fr]"><dt class="font-mono text-xs uppercase text-neutral-500">Video</dt><dd>Masters in ProRes or H.264, plus textless versions <span class="ph" data-ph>[confirm codecs]</span></dd></div>
-          <div class="grid grid-cols-[130px_1fr] gap-3 p-4 sm:grid-cols-[170px_1fr]"><dt class="font-mono text-xs uppercase text-neutral-500">Audio</dt><dd>Stereo mix and a separate music-and-effects (M&amp;E) track</dd></div>
+          <div class="grid grid-cols-[130px_1fr] gap-3 p-4 sm:grid-cols-[170px_1fr]"><dt class="font-mono text-xs uppercase text-neutral-500">Audio</dt><dd>Stereo mix and a separate music-and-effects (M&E) track</dd></div>
           <div class="grid grid-cols-[130px_1fr] gap-3 p-4 sm:grid-cols-[170px_1fr]"><dt class="font-mono text-xs uppercase text-neutral-500">Captions</dt><dd>English SRT and SDH subtitles</dd></div>
           <div class="grid grid-cols-[130px_1fr] gap-3 p-4 sm:grid-cols-[170px_1fr]"><dt class="font-mono text-xs uppercase text-neutral-500">Key art</dt><dd>16:9, 2:3, 3:4 and 4:3</dd></div>
           <div class="grid grid-cols-[130px_1fr] gap-3 p-4 sm:grid-cols-[170px_1fr]"><dt class="font-mono text-xs uppercase text-neutral-500">Metadata</dt><dd>Series and per-episode synopses, music cue sheet, trailer</dd></div>
@@ -702,21 +789,21 @@
         </dl>
       </div>
     </div>
-    <div class="wf-note mt-6"><b>WIREFRAME NOTE</b>Deliverables list follows Filmhub's requirements and Duskwire's licensing page (see playbook). Confirm each item is something you can actually hand over for every title, especially M&amp;E track, textless versions and the cue sheet. This block is a reference table, so exact values stay.</div>
+    <div class="wf-note mt-6"><b>WIREFRAME NOTE</b>Deliverables list follows Filmhub's requirements and Duskwire's licensing page (see playbook). Confirm each item is something you can actually hand over for every title, especially M&E track, textless versions and the cue sheet. This block is a reference table, so exact values stay.</div>
   </div>
 </section>
 
 <!-- ======================= 07 PRODUCTION PACKAGE ======================= -->
 <section id="production" class="border-b-2 border-neutral-900" aria-labelledby="h-prod">
   <div class="mx-auto max-w-6xl px-4 py-12 md:py-16">
-    <span class="wf-tag">[SECTION 06 · TURNKEY PRODUCTION PACKAGE]</span>
+    <span class="wf-tag">[SECTION 07 · TURNKEY PRODUCTION PACKAGE]</span>
     <h2 id="h-prod" class="mt-4 max-w-3xl text-3xl font-black tracking-tight sm:text-4xl">Turnkey production: five steps from brief to master</h2>
     <p class="mt-4 max-w-3xl text-lg leading-relaxed text-neutral-800">Turnkey means you receive finished masters. You do not hire writers, designers, composers or editors for any step. Each step has a result you can review.</p>
 
     <ol class="mt-8 space-y-4">
       <li class="grid gap-4 border-2 border-neutral-900 p-4 md:grid-cols-[72px_1fr_1fr_1fr] md:items-start">
         <span class="font-mono text-3xl font-black text-neutral-400">01</span>
-        <div><h3 class="text-lg font-bold">Concept &amp; Series Bible</h3><p class="mt-1 text-sm text-neutral-700">Timing: <span class="ph" data-ph>[X] days</span> from the approved brief.</p></div>
+        <div><h3 class="text-lg font-bold">Concept & Series Bible</h3><p class="mt-1 text-sm text-neutral-700">Timing: <span class="ph" data-ph>[X] days</span> from the approved brief.</p></div>
         <div><p class="font-mono text-[11px] uppercase text-neutral-500">You get</p><p class="mt-1">Premise, genre position, season arc, twist map and an episode-by-episode outline.</p></div>
         <div><p class="font-mono text-[11px] uppercase text-neutral-500">We need from you</p><p class="mt-1">Your format spec, target audience and any genre or content limits.</p></div>
       </li>
@@ -728,19 +815,19 @@
       </li>
       <li class="grid gap-4 border-2 border-neutral-900 p-4 md:grid-cols-[72px_1fr_1fr_1fr] md:items-start">
         <span class="font-mono text-3xl font-black text-neutral-400">03</span>
-        <div><h3 class="text-lg font-bold">Character Bible &amp; Visual Lock</h3><p class="mt-1 text-sm text-neutral-700">The look is fixed once, then reused.</p></div>
+        <div><h3 class="text-lg font-bold">Character Bible & Visual Lock</h3><p class="mt-1 text-sm text-neutral-700">The look is fixed once, then reused.</p></div>
         <div><p class="font-mono text-[11px] uppercase text-neutral-500">You get</p><p class="mt-1">Character sheets, locations, color script and key art. After you approve them, a character looks the same in episode 1 and in episode 30.</p></div>
         <div><p class="font-mono text-[11px] uppercase text-neutral-500">We need from you</p><p class="mt-1">Approval of the look. If you want licensed actors on green screen, tell us here <span class="ph" data-ph>[confirm offer]</span>.</p></div>
       </li>
       <li class="grid gap-4 border-2 border-neutral-900 p-4 md:grid-cols-[72px_1fr_1fr_1fr] md:items-start">
         <span class="font-mono text-3xl font-black text-neutral-400">04</span>
-        <div><h3 class="text-lg font-bold">Voice &amp; Original Music</h3><p class="mt-1 text-sm text-neutral-700">Recorded and scored for your series.</p></div>
+        <div><h3 class="text-lg font-bold">Voice & Original Music</h3><p class="mt-1 text-sm text-neutral-700">Recorded and scored for your series.</p></div>
         <div><p class="font-mono text-[11px] uppercase text-neutral-500">You get</p><p class="mt-1">Voice performances, an original score and a music cue sheet for your rights files.</p></div>
         <div><p class="font-mono text-[11px] uppercase text-neutral-500">We need from you</p><p class="mt-1">Notes on the pilot's voice and music before we continue.</p></div>
       </li>
       <li class="grid gap-4 border-2 border-neutral-900 p-4 md:grid-cols-[72px_1fr_1fr_1fr] md:items-start">
         <span class="font-mono text-3xl font-black text-neutral-400">05</span>
-        <div><h3 class="text-lg font-bold">Final Render &amp; Mastering</h3><p class="mt-1 text-sm text-neutral-700">Edit, VFX, grade, delivery.</p></div>
+        <div><h3 class="text-lg font-bold">Final Render & Mastering</h3><p class="mt-1 text-sm text-neutral-700">Edit, VFX, grade, delivery.</p></div>
         <div><p class="font-mono text-[11px] uppercase text-neutral-500">You get</p><p class="mt-1">Final 16:9 masters (9:16 on request), captions, key art, metadata and the chain-of-title package.</p></div>
         <div><p class="font-mono text-[11px] uppercase text-neutral-500">We need from you</p><p class="mt-1">Your delivery spec and ad-break map, if your platform uses one.</p></div>
       </li>
@@ -753,7 +840,7 @@
 <!-- ======================= 08 RETENTION ======================= -->
 <section id="retention" class="border-b-2 border-neutral-900 bg-neutral-50" aria-labelledby="h-ret">
   <div class="mx-auto max-w-6xl px-4 py-12 md:py-16">
-    <span class="wf-tag">[SECTION 07 · RETENTION MECHANICS AT SCRIPT LEVEL]</span>
+    <span class="wf-tag">[SECTION 08 · RETENTION MECHANICS AT SCRIPT LEVEL]</span>
     <h2 id="h-ret" class="mt-4 max-w-3xl text-3xl font-black tracking-tight sm:text-4xl">How retention is written into the script</h2>
     <p class="mt-4 max-w-3xl text-lg leading-relaxed text-neutral-800">Viewers tend to leave at three points: in the first seconds, around the middle, and at the end of an episode. On a FAST channel the next program is one click away, and ad breaks split the episode. We plan one device for each point.</p>
 
@@ -795,9 +882,9 @@
 <!-- ======================= 09 TIMELINE + PRICING ======================= -->
 <section id="pricing" class="border-b-2 border-neutral-900" aria-labelledby="h-price">
   <div class="mx-auto max-w-6xl px-4 py-12 md:py-16">
-    <span class="wf-tag">[SECTION 08 · TIMELINE &amp; PRICING]</span>
+    <span class="wf-tag">[SECTION 09 · TIMELINE & PRICING]</span>
     <h2 id="h-price" class="mt-4 max-w-3xl text-3xl font-black tracking-tight sm:text-4xl">Timeline and pricing</h2>
-    <p class="mt-4 max-w-3xl text-lg leading-relaxed text-neutral-800">Turnkey production starts from <span class="ph" data-ph>$[X]</span> per finished minute. The pilot arrives in 2 weeks. After that we deliver about 5 finished minutes per week.</p>
+    <p class="mt-4 max-w-3xl text-lg leading-relaxed text-neutral-800">Turnkey production costs ~$300-$400 per finished minute. The pilot arrives in 2 weeks. After that we deliver about 5 finished minutes per week.</p>
 
     <div class="mt-8 grid gap-8 lg:grid-cols-2">
       <div>
@@ -812,11 +899,12 @@
 
       <div class="border-2 border-neutral-900 bg-neutral-50 p-5">
         <p class="font-mono text-xs uppercase text-neutral-500">Turnkey production</p>
-        <p class="mt-1 text-4xl font-black sm:text-5xl">From <span class="ph" data-ph>$[X]</span> <span class="text-lg font-semibold">per finished minute</span></p>
+        <p class="mt-1 text-4xl font-black sm:text-5xl">~$300-$400 <span class="text-lg font-semibold">per finished minute</span></p>
         <p class="mt-3 text-neutral-800">A finished minute is one minute of the final master: written, voiced, scored, rendered and approved. Drafts and cut scenes do not count.</p>
         <div class="mt-4 border border-dashed border-neutral-500 bg-white p-3 font-mono text-sm leading-relaxed">
-          Example: 10 episodes × 15 min = 150 finished minutes<br>150 × <span class="ph" data-ph>$[X]</span> = <span class="ph" data-ph>$[total]</span>
+          Illustrative estimate: 10 episodes × 15-20 min = 150-200 finished minutes<br>150-200 min × $300-$400 = ~$45,000-$80,000
         </div>
+        <p class="mt-2 text-sm text-neutral-600">An estimate from the range above, not a quote. The final price depends on the factors below.</p>
         <p class="mt-4 text-neutral-800">Catalog licenses are priced per title, territory, media and term. Send the titles and the window you need and we quote within <span class="ph" data-ph>[X] business days</span>.</p>
       </div>
     </div>
@@ -835,14 +923,14 @@
         </tbody>
       </table>
     </div>
-    <div class="wf-note mt-6"><b>WIREFRAME NOTE</b>Pick one: a firm "from" price or a range. The definition of "finished minute" in the pricing block is a draft: confirm it. Do not publish the "$300–400 per minute" figure from the brief: the playbook found no source for it. ARITHMETIC TO CHECK: at 5 finished minutes per week, one 15–20 min episode takes 3–4 weeks, so a 10-episode season runs about 26–36 weeks after the pilot. Buyers will do this math. If weekly output is higher or runs in parallel, say so here.</div>
+    <div class="wf-note mt-6"><b>WIREFRAME NOTE</b>The ~$300-$400 range is Fernando's figure from the brief. The playbook found no public source for it, so it is shown as an approximate range and the example is labeled an estimate. The definition of "finished minute" in the pricing block is a draft: confirm it. ARITHMETIC TO CHECK: at 5 finished minutes per week, one 15-20 min episode takes 3-4 weeks, so a 10-episode season runs about 26-36 weeks after the pilot. Buyers will do this math. If weekly output is higher or runs in parallel, say so here.</div>
   </div>
 </section>
 
 <!-- ======================= 10 RIGHTS ======================= -->
 <section id="rights" class="border-b-2 border-neutral-900 bg-neutral-50" aria-labelledby="h-rights">
   <div class="mx-auto max-w-6xl px-4 py-12 md:py-16">
-    <span class="wf-tag">[SECTION 09 · RIGHTS &amp; LICENSING TERMS]</span>
+    <span class="wf-tag">[SECTION 10 · RIGHTS & LICENSING TERMS]</span>
     <h2 id="h-rights" class="mt-4 max-w-3xl text-3xl font-black tracking-tight sm:text-4xl">Rights and chain of title</h2>
     <p class="mt-4 max-w-3xl text-lg leading-relaxed text-neutral-800">Rights are split by media (AVOD, FAST, SVOD), territory and term. Pick the deal type to see what you receive and what Matio Studios keeps.</p>
 
@@ -891,7 +979,7 @@
 <!-- ======================= 11 FAQ ======================= -->
 <section id="faq" class="border-b-2 border-neutral-900" aria-labelledby="h-faq">
   <div class="mx-auto max-w-4xl px-4 py-12 md:py-16">
-    <span class="wf-tag">[SECTION 10 · B2B &amp; GEO FAQ]</span>
+    <span class="wf-tag">[SECTION 11 · B2B & GEO FAQ]</span>
     <div class="mt-4 flex flex-wrap items-end justify-between gap-3">
       <h2 id="h-faq" class="text-3xl font-black tracking-tight sm:text-4xl">Questions buyers ask before a screener</h2>
       <button type="button" id="faqToggle" class="btn-secondary !py-2 text-sm">Expand all</button>
@@ -923,7 +1011,7 @@
             <span class="mt-1 font-mono text-sm group-open:hidden" aria-hidden="true">[+]</span>
             <span class="mt-1 hidden font-mono text-sm group-open:inline" aria-hidden="true">[–]</span>
           </summary>
-          <div class="border-t border-dashed border-neutral-400 px-4 pb-5 pt-4 text-neutral-800 sm:px-5 leading-relaxed">Turnkey production starts from <span class="ph" data-ph>$[X]</span> per finished minute of final master. A 10-episode series of 15 minutes is 150 finished minutes. The final quote depends on episode count, genre complexity, live-action elements, rights and delivery spec. Catalog licenses are priced per title, territory, media and term.</div>
+          <div class="border-t border-dashed border-neutral-400 px-4 pb-5 pt-4 text-neutral-800 sm:px-5 leading-relaxed">Turnkey production costs ~$300-$400 per finished minute of final master. A 10-episode season of 15-20 minute episodes is 150-200 finished minutes, so about $45,000-$80,000 (illustrative estimate, not a quote). The final quote depends on episode count, genre complexity, live-action elements, rights and delivery spec. Catalog licenses are priced per title, territory, media and term.</div>
         </details>
 
         <details class="faq group border-2 border-neutral-900 bg-white" >
@@ -980,14 +1068,14 @@
           <div class="border-t border-dashed border-neutral-400 px-4 pb-5 pt-4 text-neutral-800 sm:px-5 leading-relaxed">On our own YouTube channel, average retention per episode is <span class="ph" data-ph>[X]%</span> (YouTube Studio, <span class="ph" data-ph>[period]</span>). Treat it as a reference. Your audience, schedule and ad load differ from YouTube's, so it does not forecast results on your platform.</div>
         </details>
     </div>
-    <div class="wf-note mt-6"><b>WIREFRAME NOTE</b>These nine Q&amp;As are also in the FAQPage JSON-LD in the &lt;head&gt;, word for word. When you edit an answer here, edit it in the JSON-LD too (or regenerate it). The first three questions are the ones the playbook expects buyers to ask AI search. Q08 (real actors) and the "ownership record" line in the chain-of-title package are unconfirmed offers: keep them only if true.</div>
+    <div class="wf-note mt-6"><b>WIREFRAME NOTE</b>These nine Q&As are also in the FAQPage JSON-LD in the <head>, word for word. When you edit an answer here, edit it in the JSON-LD too (or regenerate it). The first three questions are the ones the playbook expects buyers to ask AI search. Q08 (real actors) and the "ownership record" line in the chain-of-title package are unconfirmed offers: keep them only if true.</div>
   </div>
 </section>
 
 <!-- ======================= 12 FORM ======================= -->
 <section id="inquiry" class="border-b-2 border-neutral-900 bg-neutral-50" aria-labelledby="h-form">
   <div class="mx-auto max-w-6xl px-4 py-12 md:py-16">
-    <span class="wf-tag">[SECTION 11 · LICENSING &amp; PRODUCTION INQUIRY]</span>
+    <span class="wf-tag">[SECTION 12 · LICENSING & PRODUCTION INQUIRY]</span>
     <div class="mt-4 grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
       <div>
         <h2 id="h-form" class="text-3xl font-black tracking-tight sm:text-4xl">Request screeners or a production quote</h2>
@@ -1020,9 +1108,15 @@
         <div id="f-license" class="mt-5">
           <p class="text-sm font-semibold">Titles you want to see</p>
           <div class="mt-2 grid gap-2 sm:grid-cols-2">
+<label class="flex items-center gap-2 border border-neutral-400 bg-white px-3 py-2 text-sm"><input type="checkbox" name="titles" value="The Prophecy" class="h-4 w-4 accent-neutral-900"> <span>The Prophecy</span></label>
+<label class="flex items-center gap-2 border border-neutral-400 bg-white px-3 py-2 text-sm"><input type="checkbox" name="titles" value="Fallen" class="h-4 w-4 accent-neutral-900"> <span>Fallen</span></label>
+<label class="flex items-center gap-2 border border-neutral-400 bg-white px-3 py-2 text-sm"><input type="checkbox" name="titles" value="Second Hand" class="h-4 w-4 accent-neutral-900"> <span>Second Hand</span></label>
 <label class="flex items-center gap-2 border border-neutral-400 bg-white px-3 py-2 text-sm"><input type="checkbox" name="titles" value="The Scarlet Oath" class="h-4 w-4 accent-neutral-900"> <span>The Scarlet Oath</span></label>
-<label class="flex items-center gap-2 border border-neutral-400 bg-white px-3 py-2 text-sm"><input type="checkbox" name="titles" value="Two Blades: The Heather Oath" class="h-4 w-4 accent-neutral-900"> <span>Two Blades: The Heather Oath</span></label>
-<label class="flex items-center gap-2 border border-neutral-400 bg-white px-3 py-2 text-sm"><input type="checkbox" name="titles" value="The Fallen" class="h-4 w-4 accent-neutral-900"> <span>The Fallen</span></label>
+<label class="flex items-center gap-2 border border-neutral-400 bg-white px-3 py-2 text-sm"><input type="checkbox" name="titles" value="Morelli" class="h-4 w-4 accent-neutral-900"> <span>Morelli</span></label>
+<label class="flex items-center gap-2 border border-neutral-400 bg-white px-3 py-2 text-sm"><input type="checkbox" name="titles" value="El Cartero del Mundo" class="h-4 w-4 accent-neutral-900"> <span>El Cartero del Mundo</span></label>
+<label class="flex items-center gap-2 border border-neutral-400 bg-white px-3 py-2 text-sm"><input type="checkbox" name="titles" value="Juego de Seducción" class="h-4 w-4 accent-neutral-900"> <span>Juego de Seducción</span></label>
+<label class="flex items-center gap-2 border border-neutral-400 bg-white px-3 py-2 text-sm"><input type="checkbox" name="titles" value="Quédate Conmigo" class="h-4 w-4 accent-neutral-900"> <span>Quédate Conmigo</span></label>
+<label class="flex items-center gap-2 border border-neutral-400 bg-white px-3 py-2 text-sm"><input type="checkbox" name="titles" value="The Heather Oath: Two Blades" class="h-4 w-4 accent-neutral-900"> <span>The Heather Oath: Two Blades</span></label>
 <label class="flex items-center gap-2 border border-neutral-400 bg-white px-3 py-2 text-sm"><input type="checkbox" name="titles" value="Three Flowers" class="h-4 w-4 accent-neutral-900"> <span>Three Flowers</span></label>
           </div>
         </div>
@@ -1051,7 +1145,7 @@
 <!-- ======================= 13 FOOTER ======================= -->
 <footer class="bg-neutral-900 text-neutral-200" aria-label="Footer">
   <div class="mx-auto max-w-6xl px-4 py-10">
-    <span class="wf-tag !bg-white !text-neutral-900">[SECTION 12 · FOOTER]</span>
+    <span class="wf-tag !bg-white !text-neutral-900">[SECTION 13 · FOOTER]</span>
     <div class="mt-5 grid gap-8 md:grid-cols-[1.4fr_1fr_1fr]">
       <div>
         <p class="text-lg font-black tracking-[0.18em] text-white">MATIO&nbsp;STUDIOS</p>
@@ -1168,16 +1262,61 @@
   $$('input[name=track]', form).forEach(function (r) { r.addEventListener('change', syncTrack); });
   syncTrack();
   $$('[data-prefill]').forEach(function (a) { a.addEventListener('click', function () { setTrack(a.getAttribute('data-prefill')); }); });
+  // Title selection: slider posters, catalog cards and form checkboxes stay in sync
+  var ALIAS = { 'two blades: the heather oath': 'the heather oath: two blades' };
+  function key(t) { t = t.toLowerCase().trim(); if (ALIAS[t]) t = ALIAS[t]; return t.replace(/^the /, ''); }
+  var checks = $$('input[name=titles]', form), slides = $$('.slide');
+  function refreshSel() {
+    var names = [];
+    checks.forEach(function (c) { if (c.checked) names.push(c.value); });
+    slides.forEach(function (s) {
+      var on = checks.some(function (c) { return c.checked && key(c.value) === key(s.getAttribute('data-slide-title')); });
+      s.setAttribute('aria-pressed', String(on));
+    });
+    $('#sliderSel').textContent = 'Selected for screener: ' + (names.length ? names.join(', ') : 'none');
+  }
+  function pick(title, forceOn) {
+    var hit = null;
+    checks.forEach(function (c) { if (key(c.value) === key(title)) hit = c; });
+    if (!hit) return null;
+    hit.checked = forceOn === undefined ? !hit.checked : forceOn;
+    var cur = $('input[name=track]:checked', form).value;
+    if (hit.checked && cur === 'production') setTrack('both'); else syncTrack();
+    refreshSel();
+    return hit;
+  }
+  checks.forEach(function (c) { c.addEventListener('change', refreshSel); });
+  slides.forEach(function (s) {
+    s.addEventListener('click', function () {
+      var t = s.getAttribute('data-slide-title'), hit = pick(t);
+      if (hit) say(hit.checked ? 'Added to screener request: ' + t : 'Removed: ' + t);
+    });
+  });
   $$('[data-add-title]').forEach(function (b) {
     b.addEventListener('click', function () {
-      var t = b.getAttribute('data-add-title');
-      $$('input[name=titles]', form).forEach(function (c) { if (c.value === t) c.checked = true; });
-      var cur = $('input[name=track]:checked', form).value; setTrack(cur === 'production' ? 'both' : cur);
+      var t = b.getAttribute('data-add-title'); pick(t, true);
       document.getElementById('inquiry').scrollIntoView({ behavior: 'smooth' });
-      say('Added to request: ' + t);
+      say('Added to screener request: ' + t);
       setTimeout(function () { $('#f-company').focus({ preventScroll: true }); }, 500);
     });
   });
+  refreshSel();
+
+  // Slider arrows
+  var sl = $('#slider'), prev = $('#sliderPrev'), next = $('#sliderNext');
+  function arrows() {
+    prev.disabled = sl.scrollLeft <= 2;
+    next.disabled = sl.scrollLeft + sl.clientWidth >= sl.scrollWidth - 2;
+  }
+  function step(dir) { sl.scrollBy({ left: dir * Math.max(sl.clientWidth * 0.8, 180), behavior: 'smooth' }); }
+  prev.addEventListener('click', function () { step(-1); });
+  next.addEventListener('click', function () { step(1); });
+  sl.addEventListener('scroll', arrows, { passive: true });
+  sl.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+  });
+  window.addEventListener('resize', arrows); arrows();
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var bad = $$('[required]', form).filter(function (f) { return !f.value.trim() || (f.type === 'email' && !/^\S+@\S+\.\S+$/.test(f.value)); });
